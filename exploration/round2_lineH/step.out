@@ -1,0 +1,10 @@
+Pi_n^(L) collapses to [t^(L-1)]F_n/(1-t)^(n+1): n<=4 (L<=3), n=5 (L<=2)  OK
+  n=1 L=1: T Pi_n == Pi_{n+1}? True   (totals 1 vs 1)
+  n=1 L=2: T Pi_n == Pi_{n+1}? False   (totals 5 vs 7)
+  n=1 L=3: T Pi_n == Pi_{n+1}? False   (totals 12 vs 18)
+  n=2 L=1: T Pi_n == Pi_{n+1}? True   (totals 2 vs 2)
+  n=2 L=2: T Pi_n == Pi_{n+1}? False   (totals 26 vs 34)
+  n=2 L=3: T Pi_n == Pi_{n+1}? False   (totals 105 vs 157)
+  n=3 L=1: T Pi_n == Pi_{n+1}? True   (totals 6 vs 6)
+  n=3 L=2: T Pi_n == Pi_{n+1}? False   (totals 189 vs 223)
+  n=3 L=3: T Pi_n == Pi_{n+1}? False   (totals 1288 vs 1771)

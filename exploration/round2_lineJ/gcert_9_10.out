@@ -1,0 +1,3 @@
+bivariate G_k(t,t) == univariate G_k for k=3..14
+G_9(r,t) stable: CERTIFIED deg_u=14 deg Delta=98 #real roots of Delta=0 samples=1 (interp 1.6s, total 190.7s)
+G_10(r,t) stable: CERTIFIED deg_u=16 deg Delta=128 #real roots of Delta=0 samples=1 (interp 4.1s, total 1025.5s)

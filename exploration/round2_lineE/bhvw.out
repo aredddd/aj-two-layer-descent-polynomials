@@ -1,0 +1,61 @@
+diag n=2 tmode=t qsplit=False nvars=5: REFUTED
+diag n=2 tmode=t qsplit=True nvars=6: REFUTED
+diag n=2 tmode=none qsplit=False nvars=4: survives
+diag n=2 tmode=none qsplit=True nvars=5: REFUTED
+diag n=2 tmode=tL qsplit=False nvars=6: REFUTED
+diag n=2 tmode=tL qsplit=True nvars=7: REFUTED
+diag n=2 tmode=tR qsplit=False nvars=8: REFUTED
+diag n=2 tmode=tR qsplit=True nvars=9: REFUTED
+diag n=2 tmode=split qsplit=False nvars=6: REFUTED
+diag n=2 tmode=split qsplit=True nvars=7: REFUTED
+diag n=3 tmode=t qsplit=False nvars=7: REFUTED
+diag n=3 tmode=t qsplit=True nvars=9: REFUTED
+diag n=3 tmode=none qsplit=False nvars=6: survives
+diag n=3 tmode=none qsplit=True nvars=8: REFUTED
+diag n=3 tmode=tL qsplit=False nvars=9: REFUTED
+diag n=3 tmode=tL qsplit=True nvars=11: REFUTED
+diag n=3 tmode=tR qsplit=False nvars=12: REFUTED
+diag n=3 tmode=tR qsplit=True nvars=14: REFUTED
+diag n=3 tmode=split qsplit=False nvars=8: REFUTED
+diag n=3 tmode=split qsplit=True nvars=10: REFUTED
+diag n=4 tmode=t qsplit=False nvars=9: REFUTED
+diag n=4 tmode=t qsplit=True nvars=12: REFUTED
+diag n=4 tmode=none qsplit=False nvars=8: survives
+diag n=4 tmode=none qsplit=True nvars=11: REFUTED
+diag n=4 tmode=tL qsplit=False nvars=12: REFUTED
+diag n=4 tmode=tL qsplit=True nvars=15: REFUTED
+diag n=4 tmode=tR qsplit=False nvars=16: REFUTED
+diag n=4 tmode=tR qsplit=True nvars=19: REFUTED
+diag n=4 tmode=split qsplit=False nvars=10: REFUTED
+diag n=4 tmode=split qsplit=True nvars=13: REFUTED
+class n=2 k=0 j=1: survives
+class n=2 k=1 j=1: survives
+class n=2 k=1 j=2: survives
+class n=2 k=2 j=1: REFUTED
+class n=2 k=2 j=2: REFUTED
+class n=2 k=2 j=3: survives
+class n=3 k=0 j=1: survives
+class n=3 k=1 j=1: survives
+class n=3 k=1 j=2: REFUTED
+class n=3 k=2 j=1: REFUTED
+class n=3 k=2 j=2: REFUTED
+class n=3 k=2 j=3: survives
+class n=3 k=3 j=1: REFUTED
+class n=3 k=3 j=2: REFUTED
+class n=3 k=3 j=3: REFUTED
+class n=3 k=3 j=4: survives
+class n=4 k=0 j=1: survives
+class n=4 k=1 j=1: survives
+class n=4 k=1 j=2: REFUTED
+class n=4 k=2 j=1: REFUTED
+class n=4 k=2 j=2: REFUTED
+class n=4 k=2 j=3: REFUTED
+class n=4 k=3 j=1: REFUTED
+class n=4 k=3 j=2: REFUTED
+class n=4 k=3 j=3: REFUTED
+class n=4 k=3 j=4: survives
+class n=4 k=4 j=1: REFUTED
+class n=4 k=4 j=2: REFUTED
+class n=4 k=4 j=3: REFUTED
+class n=4 k=4 j=4: REFUTED
+class n=4 k=4 j=5: survives

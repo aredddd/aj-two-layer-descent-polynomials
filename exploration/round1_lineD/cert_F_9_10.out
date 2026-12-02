@@ -1,0 +1,8 @@
+F_{9,9}(s,t) STABLE (certified) deg=16 discdeg=128 interp 3.7s total 5.8s
+F_{9,8}(s,t) STABLE (certified) deg=14 discdeg=98 interp 1.1s total 1.6s
+F_{8,9}(s,t) STABLE (certified) deg=15 discdeg=126 interp 2.0s total 3.0s
+F_{9,7}(s,t) STABLE (certified) deg=13 discdeg=84 interp 0.6s total 0.7s
+F_{7,9}(s,t) STABLE (certified) deg=14 discdeg=110 interp 1.1s total 1.5s
+F_{10,10}(s,t) STABLE (certified) deg=18 discdeg=162 interp 11.6s total 25.7s
+F_{10,9}(s,t) STABLE (certified) deg=16 discdeg=128 interp 3.9s total 6.9s
+F_{9,10}(s,t) STABLE (certified) deg=17 discdeg=160 interp 6.8s total 14.3s

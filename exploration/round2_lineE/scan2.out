@@ -1,0 +1,657 @@
+51335 configs; 818 survive n=2,3
+655 survive n=4
+xxd:S,yxd:S | yyd:S
+xxd:S,yxd:S | yyd:L
+xxd:S,yxd:S | yyd:R
+xxd:S | yxd:S,yyd:S
+xxd:L | yxd:S,yyd:S
+xxd:S,yxd:S,yyd:S
+xxd:S,yxd:S,yyd:S | yya:S
+yyd:S | xxd:S,yxd:S,yya:S
+yyd:L | xxd:S,yxd:S,yya:S
+yyd:R | xxd:S,yxd:S,yya:S
+xxd:S,yxd:S | yyd:S,yya:S
+xxd:S | yxd:S,yyd:S,yya:S
+xxd:L | yxd:S,yyd:S,yya:S
+xxd:R | yxd:S,yyd:S,yya:S
+xxd:S,yxd:S,yyd:S,yya:S
+xxd:S,yyd:S,xya:S | yxd:S,yya:S
+xxd:S | xya:S | yxd:S,yyd:S,yya:S
+xxd:L | xya:S | yxd:S,yyd:S,yya:S
+xxd:R | xya:S | yxd:S,yyd:S,yya:S
+xxd:S,xya:S | yxd:S,yyd:S,yya:S
+xxd:L,xya:L | yxd:S,yyd:S,yya:S
+xya:S | xxd:S,yxd:S,yyd:S,yya:S
+xxd:S,yxd:S,yyd:S | xya:S,yya:S
+xxd:S,yxd:S,yyd:S | xya:R,yya:R
+xxd:S | yxd:S | yyd:S,xya:S,yya:S
+xxd:S | yxd:S | yyd:R,xya:R,yya:R
+xxd:S | yxd:L | yyd:S,xya:S,yya:S
+xxd:S | yxd:L | yyd:R,xya:R,yya:R
+xxd:S | yxd:R | yyd:S,xya:S,yya:S
+xxd:S | yxd:R | yyd:R,xya:R,yya:R
+xxd:L | yxd:S | yyd:S,xya:S,yya:S
+xxd:L | yxd:S | yyd:R,xya:R,yya:R
+xxd:L | yxd:L | yyd:S,xya:S,yya:S
+xxd:L | yxd:L | yyd:R,xya:R,yya:R
+xxd:R | yxd:S | yyd:S,xya:S,yya:S
+xxd:R | yxd:S | yyd:R,xya:R,yya:R
+xxd:R | yxd:L | yyd:S,xya:S,yya:S
+xxd:R | yxd:L | yyd:R,xya:R,yya:R
+xxd:S,yxd:S | yyd:S,xya:S,yya:S
+xxd:S,yxd:S | yyd:R,xya:R,yya:R
+xxd:L,yxd:L | yyd:S,xya:S,yya:S
+xxd:L,yxd:L | yyd:R,xya:R,yya:R
+xxd:R,yxd:L | yyd:S,xya:S,yya:S
+xxd:R,yxd:L | yyd:R,xya:R,yya:R
+xxd:R,yxd:R | yyd:S,xya:S,yya:S
+xxd:R,yxd:R | yyd:R,xya:R,yya:R
+yxd:S | xxd:S,yyd:S,xya:S,yya:S
+yxd:L | xxd:S,yyd:S,xya:S,yya:S
+yxd:R | xxd:S,yyd:S,xya:S,yya:S
+yxd:S | xxd:L,yyd:R,xya:R,yya:R
+yxd:L | xxd:L,yyd:R,xya:R,yya:R
+yxd:S | xxd:R,yyd:R,xya:R,yya:R
+yxd:L | xxd:R,yyd:R,xya:R,yya:R
+xxd:S | yxd:S,yyd:S,xya:S,yya:S
+xxd:S | yxd:L,yyd:R,xya:R,yya:R
+xxd:S | yxd:R,yyd:R,xya:R,yya:R
+xxd:L | yxd:S,yyd:S,xya:S,yya:S
+xxd:L | yxd:L,yyd:R,xya:R,yya:R
+xxd:R | yxd:S,yyd:S,xya:S,yya:S
+xxd:R | yxd:L,yyd:R,xya:R,yya:R
+xxd:S,yxd:S,yyd:S,xya:S,yya:S
+xxd:L,yxd:L,yyd:R,xya:R,yya:R
+xxd:R,yxd:L,yyd:R,xya:R,yya:R
+xxd:R,yxd:R,yyd:R,xya:R,yya:R
+xxd:S,yxd:S,yyd:S | xxa:S
+xxd:S,yxd:S,yyd:S | xxa:L
+yxd:S,yyd:S | xxd:S,xxa:S
+yyd:S | xxd:S,yxd:S,xxa:S
+yyd:L | xxd:S,yxd:S,xxa:S
+yyd:R | xxd:S,yxd:S,xxa:S
+xxd:S | yxd:S,yyd:S,xxa:S
+xxd:L | yxd:S,yyd:S,xxa:S
+xxd:R | yxd:S,yyd:S,xxa:S
+xxd:S,yxd:S,yyd:S,xxa:S
+yyd:S | xxd:S,yxd:S,xxa:S | yya:S
+yyd:S | xxd:S,yxd:S,xxa:S | yya:L
+yyd:S | xxd:S,yxd:S,xxa:S | yya:R
+yyd:L | xxd:S,yxd:S,xxa:S | yya:S
+xxd:S,yxd:S,yyd:S,xxa:S | yya:S
+xxd:S,yxd:S,yyd:S,xxa:S | yya:L
+xxd:S,yxd:S,yyd:S,xxa:S | yya:R
+xxd:S,yxd:S,xxa:S | yyd:S,yya:S
+xxd:S,yxd:S,xxa:S | yyd:L,yya:L
+xxd:S,yxd:S,xxa:S | yyd:R,yya:R
+xxd:S | xxa:S | yxd:S,yyd:S,yya:S
+xxd:S | xxa:L | yxd:S,yyd:S,yya:S
+xxd:S | xxa:R | yxd:S,yyd:S,yya:S
+xxd:R | xxa:S | yxd:S,yyd:S,yya:S
+xxd:S,xxa:S | yxd:S,yyd:S,yya:S
+xxd:L,xxa:L | yxd:S,yyd:S,yya:S
+xxd:L,xxa:R | yxd:S,yyd:S,yya:S
+xxd:R,xxa:R | yxd:S,yyd:S,yya:S
+xxa:S | xxd:S,yxd:S,yyd:S,yya:S
+xxa:L | xxd:S,yxd:S,yyd:S,yya:S
+xxa:R | xxd:S,yxd:S,yyd:S,yya:S
+yyd:S | xxd:S,yxd:S,xxa:S,yya:S
+yyd:L | xxd:S,yxd:S,xxa:S,yya:S
+yyd:R | xxd:S,yxd:S,xxa:S,yya:S
+xxd:S | yxd:S,yyd:S,xxa:S,yya:S
+xxd:R | yxd:S,yyd:S,xxa:S,yya:S
+xxd:S,yxd:S,yyd:S,xxa:S,yya:S
+yyd:S | xxd:S,yxd:S,xxa:S | xya:S
+yyd:L | xxd:S,yxd:S,xxa:S | xya:S
+yyd:R | xxd:S,yxd:S,xxa:S | xya:S
+xxd:S,yxd:S,yyd:S,xxa:S | xya:S
+xxd:S,yxd:S,xxa:S | yyd:S,xya:S
+xxd:S,yxd:S,xxa:S | yyd:R,xya:R
+yxd:S,xxa:S | xxd:S,yyd:S,xya:S
+yxd:S,xxa:S | xxd:L,yyd:L,xya:L
+yxd:S | yyd:S | xxd:S,xxa:S,xya:S
+yxd:S | yyd:L | xxd:S,xxa:S,xya:S
+yxd:S | yyd:R | xxd:S,xxa:S,xya:S
+yxd:L | yyd:S | xxd:S,xxa:S,xya:S
+yxd:R | yyd:S | xxd:S,xxa:S,xya:S
+yxd:R | yyd:L | xxd:S,xxa:S,xya:S
+yxd:R | yyd:R | xxd:S,xxa:S,xya:S
+yxd:S | yyd:S | xxd:L,xxa:L,xya:L
+yxd:S | yyd:L | xxd:L,xxa:L,xya:L
+yxd:S | yyd:R | xxd:L,xxa:L,xya:L
+yxd:L | yyd:S | xxd:L,xxa:L,xya:L
+yxd:R | yyd:S | xxd:L,xxa:L,xya:L
+yxd:R | yyd:L | xxd:L,xxa:L,xya:L
+yxd:R | yyd:R | xxd:L,xxa:L,xya:L
+xxd:S,yxd:S,yyd:S | xxa:S,xya:S
+xxd:S,yxd:S,yyd:S | xxa:L,xya:L
+yxd:S,yyd:S | xxd:S,xxa:S,xya:S
+yxd:L,yyd:L | xxd:S,xxa:S,xya:S
+yxd:R,yyd:L | xxd:S,xxa:S,xya:S
+yxd:R,yyd:R | xxd:S,xxa:S,xya:S
+yxd:S,yyd:S | xxd:L,xxa:L,xya:L
+yxd:L,yyd:L | xxd:L,xxa:L,xya:L
+yxd:R,yyd:L | xxd:L,xxa:L,xya:L
+yxd:R,yyd:R | xxd:L,xxa:L,xya:L
+yyd:S | xxd:S,yxd:S,xxa:S,xya:S
+yyd:L | xxd:S,yxd:S,xxa:S,xya:S
+yyd:R | xxd:S,yxd:S,xxa:S,xya:S
+yyd:S | xxd:L,yxd:L,xxa:L,xya:L
+yyd:S | xxd:L,yxd:R,xxa:L,xya:L
+yyd:L | xxd:L,yxd:R,xxa:L,xya:L
+yyd:R | xxd:L,yxd:R,xxa:L,xya:L
+yxd:S | xxd:S,yyd:S,xxa:S,xya:S
+yxd:L | xxd:S,yyd:S,xxa:S,xya:S
+yxd:R | xxd:S,yyd:S,xxa:S,xya:S
+yxd:S | xxd:L,yyd:L,xxa:L,xya:L
+yxd:S | xxd:L,yyd:R,xxa:L,xya:L
+yxd:R | xxd:L,yyd:L,xxa:L,xya:L
+yxd:R | xxd:L,yyd:R,xxa:L,xya:L
+xxd:S,yxd:S,yyd:S,xxa:S,xya:S
+xxd:L,yxd:L,yyd:L,xxa:L,xya:L
+xxd:L,yxd:R,yyd:L,xxa:L,xya:L
+xxd:L,yxd:R,yyd:R,xxa:L,xya:L
+yyd:S | xxd:S,yxd:S,xxa:S | xya:S | yya:S
+yyd:S | xxd:S,yxd:S,xxa:S | xya:S | yya:L
+yyd:S | xxd:S,yxd:S,xxa:S | xya:S | yya:R
+yyd:L | xxd:S,yxd:S,xxa:S | xya:S | yya:S
+yyd:R | xxd:S,yxd:S,xxa:S | xya:S | yya:S
+xxd:S,yxd:S,yyd:S,xxa:S | xya:S | yya:S
+xxd:S,yxd:S,yyd:S,xxa:S | xya:S | yya:L
+xxd:S,yxd:S,yyd:S,xxa:S | xya:S | yya:R
+xxd:S,yxd:S,xxa:S | yyd:S,xya:S | yya:S
+xxd:S,yxd:S,xxa:S | yyd:S,xya:S | yya:L
+xxd:S,yxd:S,xxa:S | yyd:S,xya:S | yya:R
+xxd:S,yxd:S,xxa:S | yyd:R,xya:R | yya:S
+xxd:S,yxd:S,xxa:S | yyd:R,xya:R | yya:L
+yxd:S,xxa:S | xxd:S,yyd:S,xya:S | yya:S
+xxd:S,xxa:S | yyd:S,xya:S | yxd:S,yya:S
+xxd:S,xxa:S | yyd:R,xya:R | yxd:S,yya:S
+xxa:S | xxd:S,yyd:S,xya:S | yxd:S,yya:S
+xxd:S,yxd:S,xxa:S | xya:S | yyd:S,yya:S
+xxd:S,yxd:S,xxa:S | xya:L | yyd:S,yya:S
+xxd:S,yxd:S,xxa:S | xya:R | yyd:S,yya:S
+xxd:S,yxd:S,xxa:S | xya:S | yyd:L,yya:L
+xxd:S,yxd:S,xxa:S | xya:S | yyd:R,yya:L
+xxd:S,yxd:S,xxa:S | xya:S | yyd:R,yya:R
+yxd:S,xxa:S | xxd:S,xya:S | yyd:S,yya:S
+yxd:S,xxa:S | xxd:L,xya:L | yyd:S,yya:S
+xxd:S | xxa:S | xya:S | yxd:S,yyd:S,yya:S
+xxd:S | xxa:L | xya:S | yxd:S,yyd:S,yya:S
+xxd:S | xxa:R | xya:S | yxd:S,yyd:S,yya:S
+xxd:R | xxa:S | xya:S | yxd:S,yyd:S,yya:S
+xxd:S,xxa:S | xya:S | yxd:S,yyd:S,yya:S
+xxd:S,xxa:S | xya:L | yxd:S,yyd:S,yya:S
+xxd:S,xxa:S | xya:R | yxd:S,yyd:S,yya:S
+xxd:L,xxa:L | xya:S | yxd:S,yyd:S,yya:S
+xxd:L,xxa:R | xya:S | yxd:S,yyd:S,yya:S
+xxd:R,xxa:L | xya:S | yxd:S,yyd:S,yya:S
+xxd:R,xxa:R | xya:S | yxd:S,yyd:S,yya:S
+xxa:S | xxd:S,xya:S | yxd:S,yyd:S,yya:S
+xxa:L | xxd:S,xya:S | yxd:S,yyd:S,yya:S
+xxa:R | xxd:S,xya:S | yxd:S,yyd:S,yya:S
+xxa:S | xxd:L,xya:L | yxd:S,yyd:S,yya:S
+xxa:R | xxd:L,xya:L | yxd:S,yyd:S,yya:S
+xxa:S | xya:S | xxd:S,yxd:S,yyd:S,yya:S
+xxa:L | xya:S | xxd:S,yxd:S,yyd:S,yya:S
+xxa:R | xya:S | xxd:S,yxd:S,yyd:S,yya:S
+yxd:S | yyd:S | xxd:S,xxa:S,xya:S | yya:S
+yxd:S | yyd:S | xxd:S,xxa:S,xya:S | yya:L
+yxd:S | yyd:S | xxd:S,xxa:S,xya:S | yya:R
+yxd:S | yyd:L | xxd:S,xxa:S,xya:S | yya:S
+yxd:S | yyd:R | xxd:S,xxa:S,xya:S | yya:S
+yxd:L | yyd:S | xxd:S,xxa:S,xya:S | yya:S
+yxd:R | yyd:S | xxd:S,xxa:S,xya:S | yya:S
+yxd:R | yyd:S | xxd:S,xxa:S,xya:S | yya:L
+yxd:R | yyd:S | xxd:S,xxa:S,xya:S | yya:R
+yxd:R | yyd:L | xxd:S,xxa:S,xya:S | yya:S
+yxd:R | yyd:R | xxd:S,xxa:S,xya:S | yya:S
+yxd:R | yyd:R | xxd:S,xxa:S,xya:S | yya:L
+yxd:S | yyd:S | xxd:L,xxa:L,xya:L | yya:S
+yxd:S | yyd:S | xxd:L,xxa:L,xya:L | yya:L
+yxd:S | yyd:S | xxd:L,xxa:L,xya:L | yya:R
+yxd:S | yyd:L | xxd:L,xxa:L,xya:L | yya:S
+yxd:S | yyd:R | xxd:L,xxa:L,xya:L | yya:S
+yxd:L | yyd:S | xxd:L,xxa:L,xya:L | yya:S
+yxd:R | yyd:S | xxd:L,xxa:L,xya:L | yya:S
+yxd:R | yyd:S | xxd:L,xxa:L,xya:L | yya:L
+yxd:R | yyd:S | xxd:L,xxa:L,xya:L | yya:R
+yxd:R | yyd:L | xxd:L,xxa:L,xya:L | yya:S
+yxd:R | yyd:R | xxd:L,xxa:L,xya:L | yya:S
+yxd:R | yyd:R | xxd:L,xxa:L,xya:L | yya:L
+xxd:S,yxd:S,yyd:S | xxa:S,xya:S | yya:S
+yxd:S,yyd:S | xxd:S,xxa:S,xya:S | yya:S
+yxd:S,yyd:S | xxd:S,xxa:S,xya:S | yya:L
+yxd:S,yyd:S | xxd:S,xxa:S,xya:S | yya:R
+yxd:L,yyd:L | xxd:S,xxa:S,xya:S | yya:S
+yxd:R,yyd:L | xxd:S,xxa:S,xya:S | yya:S
+yxd:R,yyd:R | xxd:S,xxa:S,xya:S | yya:S
+yxd:R,yyd:R | xxd:S,xxa:S,xya:S | yya:L
+yxd:S,yyd:S | xxd:L,xxa:L,xya:L | yya:S
+yxd:S,yyd:S | xxd:L,xxa:L,xya:L | yya:L
+yxd:S,yyd:S | xxd:L,xxa:L,xya:L | yya:R
+yxd:L,yyd:L | xxd:L,xxa:L,xya:L | yya:S
+yxd:R,yyd:L | xxd:L,xxa:L,xya:L | yya:S
+yxd:R,yyd:R | xxd:L,xxa:L,xya:L | yya:S
+yxd:R,yyd:R | xxd:L,xxa:L,xya:L | yya:L
+yyd:S | xxd:S,yxd:S,xxa:S,xya:S | yya:S
+yyd:S | xxd:S,yxd:S,xxa:S,xya:S | yya:L
+yyd:S | xxd:S,yxd:S,xxa:S,xya:S | yya:R
+yyd:L | xxd:S,yxd:S,xxa:S,xya:S | yya:S
+yyd:R | xxd:S,yxd:S,xxa:S,xya:S | yya:S
+yyd:S | xxd:L,yxd:L,xxa:L,xya:L | yya:S
+yyd:S | xxd:L,yxd:R,xxa:L,xya:L | yya:S
+yyd:S | xxd:L,yxd:R,xxa:L,xya:L | yya:L
+yyd:S | xxd:L,yxd:R,xxa:L,xya:L | yya:R
+yyd:L | xxd:L,yxd:R,xxa:L,xya:L | yya:S
+yyd:R | xxd:L,yxd:R,xxa:L,xya:L | yya:S
+yyd:R | xxd:L,yxd:R,xxa:L,xya:L | yya:L
+yyd:S | xxd:S,xxa:S,xya:S | yxd:S,yya:S
+yyd:L | xxd:S,xxa:S,xya:S | yxd:S,yya:S
+yyd:R | xxd:S,xxa:S,xya:S | yxd:S,yya:S
+yyd:S | xxd:S,xxa:S,xya:S | yxd:L,yya:L
+yyd:S | xxd:S,xxa:S,xya:S | yxd:L,yya:R
+yyd:S | xxd:S,xxa:S,xya:S | yxd:R,yya:L
+yyd:S | xxd:S,xxa:S,xya:S | yxd:R,yya:R
+yyd:L | xxd:S,xxa:S,xya:S | yxd:R,yya:L
+yyd:L | xxd:S,xxa:S,xya:S | yxd:R,yya:R
+yyd:R | xxd:S,xxa:S,xya:S | yxd:R,yya:L
+yyd:S | xxd:L,xxa:L,xya:L | yxd:S,yya:S
+yyd:L | xxd:L,xxa:L,xya:L | yxd:S,yya:S
+yyd:R | xxd:L,xxa:L,xya:L | yxd:S,yya:S
+yyd:S | xxd:L,xxa:L,xya:L | yxd:L,yya:L
+yyd:S | xxd:L,xxa:L,xya:L | yxd:L,yya:R
+yyd:R | xxd:L,xxa:L,xya:L | yxd:L,yya:L
+yyd:S | xxd:L,xxa:L,xya:L | yxd:R,yya:L
+yyd:S | xxd:L,xxa:L,xya:L | yxd:R,yya:R
+yyd:R | xxd:L,xxa:L,xya:L | yxd:R,yya:L
+yyd:R | xxd:L,xxa:L,xya:L | yxd:R,yya:R
+yyd:S | xxa:S,xya:S | xxd:S,yxd:S,yya:S
+yyd:S | xxa:L,xya:L | xxd:S,yxd:S,yya:S
+yyd:L | xxa:S,xya:S | xxd:S,yxd:S,yya:S
+yyd:R | xxa:S,xya:S | xxd:S,yxd:S,yya:S
+yyd:R | xxa:L,xya:L | xxd:S,yxd:S,yya:S
+yxd:S | xxd:S,yyd:S,xxa:S,xya:S | yya:S
+yxd:S | xxd:S,yyd:S,xxa:S,xya:S | yya:L
+yxd:S | xxd:S,yyd:S,xxa:S,xya:S | yya:R
+yxd:L | xxd:S,yyd:S,xxa:S,xya:S | yya:S
+yxd:R | xxd:S,yyd:S,xxa:S,xya:S | yya:S
+yxd:R | xxd:S,yyd:S,xxa:S,xya:S | yya:L
+yxd:R | xxd:S,yyd:S,xxa:S,xya:S | yya:R
+yxd:S | xxd:L,yyd:L,xxa:L,xya:L | yya:S
+yxd:S | xxd:L,yyd:R,xxa:L,xya:L | yya:S
+yxd:S | xxd:L,yyd:R,xxa:L,xya:L | yya:L
+yxd:R | xxd:L,yyd:L,xxa:L,xya:L | yya:S
+yxd:R | xxd:L,yyd:R,xxa:L,xya:L | yya:S
+xxd:S,yxd:S,yyd:S,xxa:S,xya:S | yya:S
+xxd:S,yxd:S,yyd:S,xxa:S,xya:S | yya:L
+xxd:S,yxd:S,yyd:S,xxa:S,xya:S | yya:R
+xxd:L,yxd:L,yyd:L,xxa:L,xya:L | yya:S
+xxd:L,yxd:R,yyd:L,xxa:L,xya:L | yya:S
+xxd:L,yxd:R,yyd:R,xxa:L,xya:L | yya:S
+xxd:L,yxd:R,yyd:R,xxa:L,xya:L | yya:L
+xxd:S | yyd:S,xxa:S,xya:S | yxd:S,yya:S
+xxd:L | yyd:S,xxa:S,xya:S | yxd:S,yya:S
+xxd:R | yyd:S,xxa:S,xya:S | yxd:S,yya:S
+xxd:S,yyd:S,xxa:S,xya:S | yxd:S,yya:S
+xxd:S,yyd:S,xxa:S,xya:S | yxd:L,yya:L
+xxd:S,yyd:S,xxa:S,xya:S | yxd:L,yya:R
+xxd:S,yyd:S,xxa:S,xya:S | yxd:R,yya:L
+xxd:S,yyd:S,xxa:S,xya:S | yxd:R,yya:R
+xxd:L,yyd:L,xxa:L,xya:L | yxd:S,yya:S
+xxd:L,yyd:R,xxa:L,xya:L | yxd:S,yya:S
+xxd:L,yyd:R,xxa:L,xya:L | yxd:L,yya:L
+xxd:L,yyd:R,xxa:L,xya:L | yxd:R,yya:L
+yyd:S,xxa:S,xya:S | xxd:S,yxd:S,yya:S
+yyd:R,xxa:L,xya:L | xxd:S,yxd:S,yya:S
+xxd:S,yxd:S | xxa:S,xya:S | yyd:S,yya:S
+xxd:S,yxd:S | xxa:L,xya:L | yyd:S,yya:S
+yxd:S | xxd:S,xxa:S,xya:S | yyd:S,yya:S
+yxd:S | xxd:S,xxa:S,xya:S | yyd:L,yya:L
+yxd:S | xxd:S,xxa:S,xya:S | yyd:L,yya:R
+yxd:S | xxd:S,xxa:S,xya:S | yyd:R,yya:L
+yxd:S | xxd:S,xxa:S,xya:S | yyd:R,yya:R
+yxd:L | xxd:S,xxa:S,xya:S | yyd:S,yya:S
+yxd:L | xxd:S,xxa:S,xya:S | yyd:R,yya:R
+yxd:R | xxd:S,xxa:S,xya:S | yyd:S,yya:S
+yxd:R | xxd:S,xxa:S,xya:S | yyd:L,yya:L
+yxd:R | xxd:S,xxa:S,xya:S | yyd:R,yya:L
+yxd:R | xxd:S,xxa:S,xya:S | yyd:R,yya:R
+yxd:S | xxd:L,xxa:L,xya:L | yyd:S,yya:S
+yxd:S | xxd:L,xxa:L,xya:L | yyd:L,yya:L
+yxd:S | xxd:L,xxa:L,xya:L | yyd:R,yya:L
+yxd:S | xxd:L,xxa:L,xya:L | yyd:R,yya:R
+yxd:L | xxd:L,xxa:L,xya:L | yyd:S,yya:S
+yxd:L | xxd:L,xxa:L,xya:L | yyd:R,yya:R
+yxd:R | xxd:L,xxa:L,xya:L | yyd:S,yya:S
+yxd:R | xxd:L,xxa:L,xya:L | yyd:L,yya:L
+yxd:R | xxd:L,xxa:L,xya:L | yyd:L,yya:R
+yxd:R | xxd:L,xxa:L,xya:L | yyd:R,yya:L
+yxd:R | xxd:L,xxa:L,xya:L | yyd:R,yya:R
+xxd:S,yxd:S,xxa:S,xya:S | yyd:S,yya:S
+xxd:S,yxd:S,xxa:S,xya:S | yyd:L,yya:L
+xxd:S,yxd:S,xxa:S,xya:S | yyd:R,yya:R
+xxd:L,yxd:L,xxa:L,xya:L | yyd:S,yya:S
+xxd:L,yxd:L,xxa:L,xya:L | yyd:R,yya:R
+xxd:L,yxd:R,xxa:L,xya:L | yyd:S,yya:S
+xxd:L,yxd:R,xxa:L,xya:L | yyd:L,yya:L
+xxd:L,yxd:R,xxa:L,xya:L | yyd:L,yya:R
+xxd:L,yxd:R,xxa:L,xya:L | yyd:R,yya:L
+xxd:L,yxd:R,xxa:L,xya:L | yyd:R,yya:R
+xxd:S | xxa:S,xya:S | yxd:S,yyd:S,yya:S
+xxd:S | xxa:L,xya:L | yxd:S,yyd:S,yya:S
+xxd:L | xxa:S,xya:S | yxd:S,yyd:S,yya:S
+xxd:R | xxa:S,xya:S | yxd:S,yyd:S,yya:S
+xxd:S,xxa:S,xya:S | yxd:S,yyd:S,yya:S
+xxd:S,xxa:S,xya:S | yxd:L,yyd:L,yya:L
+xxd:S,xxa:S,xya:S | yxd:L,yyd:L,yya:R
+xxd:S,xxa:S,xya:S | yxd:L,yyd:R,yya:L
+xxd:S,xxa:S,xya:S | yxd:L,yyd:R,yya:R
+xxd:S,xxa:S,xya:S | yxd:R,yyd:L,yya:L
+xxd:S,xxa:S,xya:S | yxd:R,yyd:L,yya:R
+xxd:S,xxa:S,xya:S | yxd:R,yyd:R,yya:L
+xxd:S,xxa:S,xya:S | yxd:R,yyd:R,yya:R
+xxd:L,xxa:L,xya:L | yxd:S,yyd:S,yya:S
+xxd:L,xxa:R,xya:L | yxd:S,yyd:S,yya:S
+xxd:L,xxa:L,xya:L | yxd:L,yyd:L,yya:L
+xxd:L,xxa:L,xya:L | yxd:L,yyd:L,yya:R
+xxd:L,xxa:L,xya:L | yxd:L,yyd:R,yya:L
+xxd:L,xxa:L,xya:L | yxd:L,yyd:R,yya:R
+xxd:L,xxa:L,xya:L | yxd:R,yyd:L,yya:L
+xxd:L,xxa:L,xya:L | yxd:R,yyd:L,yya:R
+xxd:L,xxa:L,xya:L | yxd:R,yyd:R,yya:L
+xxd:L,xxa:L,xya:L | yxd:R,yyd:R,yya:R
+xxd:R,xxa:L,xya:L | yxd:S,yyd:S,yya:S
+xxa:S,xya:S | xxd:S,yxd:S,yyd:S,yya:S
+xxa:L,xya:L | xxd:S,yxd:S,yyd:S,yya:S
+yyd:S | xxd:S,xya:S | yxd:S,xxa:S,yya:S
+yyd:S | xya:S | xxd:S,yxd:S,xxa:S,yya:S
+yyd:L | xya:S | xxd:S,yxd:S,xxa:S,yya:S
+yyd:R | xya:S | xxd:S,yxd:S,xxa:S,yya:S
+xxd:S | yyd:S,xya:S | yxd:S,xxa:S,yya:S
+xxd:L | yyd:S,xya:S | yxd:S,xxa:S,yya:S
+xxd:S,yyd:S,xya:S | yxd:S,xxa:S,yya:S
+yyd:S,xya:S | xxd:S,yxd:S,xxa:S,yya:S
+yyd:R,xya:R | xxd:S,yxd:S,xxa:S,yya:S
+xxd:S | xya:S | yxd:S,yyd:S,xxa:S,yya:S
+xxd:L | xya:S | yxd:S,yyd:S,xxa:S,yya:S
+xxd:R | xya:S | yxd:S,yyd:S,xxa:S,yya:S
+xxd:S,xya:S | yxd:S,yyd:S,xxa:S,yya:S
+xxd:L,xya:L | yxd:S,yyd:S,xxa:S,yya:S
+xya:S | xxd:S,yxd:S,yyd:S,xxa:S,yya:S
+xya:L | xxd:S,yxd:S,yyd:S,xxa:S,yya:S
+xya:R | xxd:S,yxd:S,yyd:S,xxa:S,yya:S
+xxd:S,yxd:S,yyd:S | xxa:S | xya:S,yya:S
+xxd:S,yxd:S,yyd:S | xxa:S | xya:R,yya:R
+yxd:S,yyd:S | xxd:S,xxa:S | xya:S,yya:S
+yxd:S,yyd:S | xxd:S,xxa:S | xya:R,yya:R
+yyd:S | xxd:S,yxd:S,xxa:S | xya:S,yya:S
+yyd:S | xxd:S,yxd:S,xxa:S | xya:R,yya:R
+yyd:L | xxd:S,yxd:S,xxa:S | xya:S,yya:S
+yyd:L | xxd:S,yxd:S,xxa:S | xya:R,yya:R
+yyd:R | xxd:S,yxd:S,xxa:S | xya:S,yya:S
+yyd:S | yxd:S,xxa:S | xxd:S,xya:S,yya:S
+yyd:L | yxd:S,xxa:S | xxd:S,xya:S,yya:S
+yyd:R | yxd:S,xxa:S | xxd:S,xya:S,yya:S
+xxd:S | yxd:S,yyd:S,xxa:S | xya:S,yya:S
+xxd:S | yxd:S,yyd:S,xxa:S | xya:R,yya:R
+xxd:L | yxd:S,yyd:S,xxa:S | xya:S,yya:S
+xxd:L | yxd:S,yyd:S,xxa:S | xya:R,yya:R
+xxd:R | yxd:S,yyd:S,xxa:S | xya:S,yya:S
+xxd:S,yxd:S,yyd:S,xxa:S | xya:S,yya:S
+xxd:S,yxd:S,yyd:S,xxa:S | xya:R,yya:R
+yxd:S,yyd:S,xxa:S | xxd:S,xya:S,yya:S
+yxd:S,yyd:S,xxa:S | xxd:L,xya:R,yya:R
+xxd:S | yxd:S | xxa:S | yyd:S,xya:S,yya:S
+xxd:S | yxd:S | xxa:L | yyd:S,xya:S,yya:S
+xxd:S | yxd:S | xxa:R | yyd:S,xya:S,yya:S
+xxd:S | yxd:S | xxa:S | yyd:R,xya:R,yya:R
+xxd:S | yxd:S | xxa:L | yyd:R,xya:R,yya:R
+xxd:S | yxd:S | xxa:R | yyd:R,xya:R,yya:R
+xxd:S | yxd:L | xxa:S | yyd:S,xya:S,yya:S
+xxd:S | yxd:L | xxa:L | yyd:S,xya:S,yya:S
+xxd:S | yxd:L | xxa:R | yyd:S,xya:S,yya:S
+xxd:S | yxd:L | xxa:S | yyd:R,xya:R,yya:R
+xxd:S | yxd:L | xxa:L | yyd:R,xya:R,yya:R
+xxd:S | yxd:L | xxa:R | yyd:R,xya:R,yya:R
+xxd:S | yxd:R | xxa:S | yyd:S,xya:S,yya:S
+xxd:S | yxd:R | xxa:S | yyd:R,xya:R,yya:R
+xxd:L | yxd:S | xxa:S | yyd:S,xya:S,yya:S
+xxd:L | yxd:S | xxa:S | yyd:R,xya:R,yya:R
+xxd:L | yxd:L | xxa:S | yyd:S,xya:S,yya:S
+xxd:L | yxd:L | xxa:R | yyd:S,xya:S,yya:S
+xxd:L | yxd:L | xxa:S | yyd:R,xya:R,yya:R
+xxd:L | yxd:L | xxa:L | yyd:R,xya:R,yya:R
+xxd:L | yxd:L | xxa:R | yyd:R,xya:R,yya:R
+xxd:R | yxd:S | xxa:S | yyd:S,xya:S,yya:S
+xxd:R | yxd:S | xxa:S | yyd:R,xya:R,yya:R
+xxd:R | yxd:L | xxa:S | yyd:S,xya:S,yya:S
+xxd:R | yxd:L | xxa:R | yyd:S,xya:S,yya:S
+xxd:R | yxd:L | xxa:S | yyd:R,xya:R,yya:R
+xxd:S,yxd:S | xxa:S | yyd:S,xya:S,yya:S
+xxd:S,yxd:S | xxa:L | yyd:S,xya:S,yya:S
+xxd:S,yxd:S | xxa:R | yyd:S,xya:S,yya:S
+xxd:S,yxd:S | xxa:S | yyd:R,xya:R,yya:R
+xxd:S,yxd:S | xxa:L | yyd:R,xya:R,yya:R
+xxd:S,yxd:S | xxa:R | yyd:R,xya:R,yya:R
+xxd:L,yxd:L | xxa:S | yyd:S,xya:S,yya:S
+xxd:L,yxd:L | xxa:R | yyd:S,xya:S,yya:S
+xxd:L,yxd:L | xxa:S | yyd:R,xya:R,yya:R
+xxd:L,yxd:L | xxa:L | yyd:R,xya:R,yya:R
+xxd:L,yxd:L | xxa:R | yyd:R,xya:R,yya:R
+xxd:R,yxd:L | xxa:S | yyd:S,xya:S,yya:S
+xxd:R,yxd:L | xxa:R | yyd:S,xya:S,yya:S
+xxd:R,yxd:L | xxa:S | yyd:R,xya:R,yya:R
+xxd:R,yxd:R | xxa:S | yyd:S,xya:S,yya:S
+xxd:R,yxd:R | xxa:S | yyd:R,xya:R,yya:R
+yxd:S | xxd:S,xxa:S | yyd:S,xya:S,yya:S
+yxd:S | xxd:S,xxa:S | yyd:R,xya:R,yya:R
+yxd:L | xxd:S,xxa:S | yyd:S,xya:S,yya:S
+yxd:L | xxd:S,xxa:S | yyd:R,xya:R,yya:R
+yxd:R | xxd:S,xxa:S | yyd:S,xya:S,yya:S
+yxd:R | xxd:S,xxa:S | yyd:R,xya:R,yya:R
+yxd:S | xxd:L,xxa:L | yyd:S,xya:S,yya:S
+yxd:S | xxd:L,xxa:R | yyd:S,xya:S,yya:S
+yxd:S | xxd:L,xxa:L | yyd:R,xya:R,yya:R
+yxd:S | xxd:L,xxa:R | yyd:R,xya:R,yya:R
+yxd:L | xxd:L,xxa:L | yyd:S,xya:S,yya:S
+yxd:L | xxd:L,xxa:R | yyd:S,xya:S,yya:S
+yxd:L | xxd:L,xxa:L | yyd:R,xya:R,yya:R
+yxd:L | xxd:L,xxa:R | yyd:R,xya:R,yya:R
+yxd:R | xxd:L,xxa:L | yyd:S,xya:S,yya:S
+yxd:R | xxd:L,xxa:L | yyd:R,xya:R,yya:R
+yxd:S | xxd:R,xxa:L | yyd:S,xya:S,yya:S
+yxd:S | xxd:R,xxa:R | yyd:S,xya:S,yya:S
+yxd:S | xxd:R,xxa:R | yyd:R,xya:R,yya:R
+yxd:L | xxd:R,xxa:L | yyd:S,xya:S,yya:S
+yxd:L | xxd:R,xxa:R | yyd:S,xya:S,yya:S
+yxd:L | xxd:R,xxa:L | yyd:R,xya:R,yya:R
+yxd:L | xxd:R,xxa:R | yyd:R,xya:R,yya:R
+yxd:S | xxa:S | xxd:S,yyd:S,xya:S,yya:S
+yxd:S | xxa:L | xxd:S,yyd:S,xya:S,yya:S
+yxd:S | xxa:R | xxd:S,yyd:S,xya:S,yya:S
+yxd:L | xxa:S | xxd:S,yyd:S,xya:S,yya:S
+yxd:L | xxa:L | xxd:S,yyd:S,xya:S,yya:S
+yxd:L | xxa:R | xxd:S,yyd:S,xya:S,yya:S
+yxd:R | xxa:S | xxd:S,yyd:S,xya:S,yya:S
+yxd:L | xxa:S | xxd:L,yyd:R,xya:R,yya:R
+yxd:L | xxa:R | xxd:L,yyd:R,xya:R,yya:R
+yxd:S | xxa:S | xxd:R,yyd:R,xya:R,yya:R
+yxd:L | xxa:S | xxd:R,yyd:R,xya:R,yya:R
+yxd:L | xxa:L | xxd:R,yyd:R,xya:R,yya:R
+yxd:L | xxa:R | xxd:R,yyd:R,xya:R,yya:R
+xxd:S | yxd:S,xxa:S | yyd:S,xya:S,yya:S
+xxd:S | yxd:S,xxa:S | yyd:R,xya:R,yya:R
+xxd:S | yxd:L,xxa:L | yyd:S,xya:S,yya:S
+xxd:S | yxd:L,xxa:R | yyd:S,xya:S,yya:S
+xxd:S | yxd:L,xxa:L | yyd:R,xya:R,yya:R
+xxd:S | yxd:L,xxa:R | yyd:R,xya:R,yya:R
+xxd:S | yxd:R,xxa:L | yyd:S,xya:S,yya:S
+xxd:S | yxd:R,xxa:R | yyd:S,xya:S,yya:S
+xxd:S | yxd:R,xxa:L | yyd:R,xya:R,yya:R
+xxd:S | yxd:R,xxa:R | yyd:R,xya:R,yya:R
+xxd:L | yxd:S,xxa:S | yyd:S,xya:S,yya:S
+xxd:L | yxd:S,xxa:S | yyd:R,xya:R,yya:R
+xxd:L | yxd:L,xxa:L | yyd:S,xya:S,yya:S
+xxd:L | yxd:L,xxa:R | yyd:S,xya:S,yya:S
+xxd:L | yxd:L,xxa:R | yyd:R,xya:R,yya:R
+xxd:L | yxd:R,xxa:R | yyd:S,xya:S,yya:S
+xxd:L | yxd:R,xxa:R | yyd:R,xya:R,yya:R
+xxd:R | yxd:S,xxa:S | yyd:S,xya:S,yya:S
+xxd:R | yxd:S,xxa:S | yyd:R,xya:R,yya:R
+xxd:R | yxd:L,xxa:L | yyd:R,xya:R,yya:R
+xxd:S,yxd:S,xxa:S | yyd:S,xya:S,yya:S
+xxd:S,yxd:S,xxa:S | yyd:L,xya:R,yya:R
+xxd:S,yxd:S,xxa:S | yyd:R,xya:R,yya:L
+xxd:S,yxd:S,xxa:S | yyd:R,xya:R,yya:R
+xxd:L,yxd:L,xxa:L | yyd:S,xya:S,yya:S
+xxd:L,yxd:L,xxa:R | yyd:S,xya:S,yya:S
+xxd:L,yxd:L,xxa:L | yyd:R,xya:R,yya:R
+xxd:L,yxd:L,xxa:R | yyd:R,xya:R,yya:R
+xxd:L,yxd:R,xxa:L | yyd:S,xya:S,yya:S
+xxd:L,yxd:R,xxa:R | yyd:S,xya:S,yya:S
+xxd:L,yxd:R,xxa:L | yyd:R,xya:R,yya:R
+xxd:L,yxd:R,xxa:R | yyd:R,xya:R,yya:R
+xxd:R,yxd:L,xxa:L | yyd:S,xya:S,yya:S
+xxd:R,yxd:L,xxa:R | yyd:S,xya:S,yya:S
+xxd:R,yxd:L,xxa:L | yyd:R,xya:R,yya:R
+xxd:R,yxd:L,xxa:R | yyd:R,xya:R,yya:R
+xxd:R,yxd:R,xxa:L | yyd:S,xya:S,yya:S
+xxd:R,yxd:R,xxa:R | yyd:S,xya:S,yya:S
+xxd:R,yxd:R,xxa:L | yyd:R,xya:R,yya:R
+xxd:R,yxd:R,xxa:R | yyd:R,xya:R,yya:R
+yxd:S,xxa:S | xxd:S,yyd:S,xya:S,yya:S
+yxd:L,xxa:L | xxd:S,yyd:S,xya:S,yya:S
+yxd:L,xxa:R | xxd:S,yyd:S,xya:S,yya:S
+yxd:R,xxa:L | xxd:S,yyd:S,xya:S,yya:S
+yxd:R,xxa:R | xxd:S,yyd:S,xya:S,yya:S
+yxd:S,xxa:S | xxd:L,yyd:R,xya:R,yya:R
+yxd:L,xxa:R | xxd:L,yyd:R,xya:R,yya:R
+yxd:S,xxa:S | xxd:R,yyd:R,xya:R,yya:R
+xxd:S | xxa:S | yxd:S,yyd:S,xya:S,yya:S
+xxd:S | xxa:L | yxd:S,yyd:S,xya:S,yya:S
+xxd:S | xxa:R | yxd:S,yyd:S,xya:S,yya:S
+xxd:S | xxa:S | yxd:L,yyd:R,xya:R,yya:R
+xxd:S | xxa:L | yxd:L,yyd:R,xya:R,yya:R
+xxd:S | xxa:R | yxd:L,yyd:R,xya:R,yya:R
+xxd:S | xxa:S | yxd:R,yyd:R,xya:R,yya:R
+xxd:L | xxa:S | yxd:S,yyd:S,xya:S,yya:S
+xxd:L | xxa:S | yxd:L,yyd:R,xya:R,yya:R
+xxd:L | xxa:R | yxd:L,yyd:R,xya:R,yya:R
+xxd:R | xxa:S | yxd:S,yyd:S,xya:S,yya:S
+xxd:R | xxa:S | yxd:L,yyd:R,xya:R,yya:R
+xxd:S,xxa:S | yxd:S,yyd:S,xya:S,yya:S
+xxd:S,xxa:S | yxd:L,yyd:R,xya:R,yya:R
+xxd:S,xxa:S | yxd:R,yyd:R,xya:R,yya:R
+xxd:L,xxa:L | yxd:S,yyd:S,xya:S,yya:S
+xxd:L,xxa:L | yxd:L,yyd:R,xya:R,yya:R
+xxd:L,xxa:R | yxd:L,yyd:R,xya:R,yya:R
+xxd:L,xxa:L | yxd:R,yyd:R,xya:R,yya:R
+xxd:R,xxa:R | yxd:S,yyd:S,xya:S,yya:S
+xxd:R,xxa:L | yxd:L,yyd:R,xya:R,yya:R
+xxd:R,xxa:R | yxd:L,yyd:R,xya:R,yya:R
+xxa:S | xxd:S,yxd:S,yyd:S,xya:S,yya:S
+xxa:L | xxd:S,yxd:S,yyd:S,xya:S,yya:S
+xxa:R | xxd:S,yxd:S,yyd:S,xya:S,yya:S
+xxa:S | xxd:L,yxd:L,yyd:R,xya:R,yya:R
+xxa:R | xxd:L,yxd:L,yyd:R,xya:R,yya:R
+xxa:S | xxd:R,yxd:L,yyd:R,xya:R,yya:R
+xxa:S | xxd:R,yxd:R,yyd:R,xya:R,yya:R
+xxd:S,yxd:S | yyd:S | xxa:S,xya:S,yya:S
+yxd:S | yyd:S | xxd:S,xxa:S,xya:S,yya:S
+yxd:S | yyd:L | xxd:S,xxa:S,xya:S,yya:S
+yxd:S | yyd:R | xxd:S,xxa:S,xya:S,yya:S
+yxd:L | yyd:S | xxd:S,xxa:S,xya:S,yya:S
+yxd:R | yyd:S | xxd:S,xxa:S,xya:S,yya:S
+yxd:R | yyd:L | xxd:S,xxa:S,xya:S,yya:S
+yxd:R | yyd:R | xxd:S,xxa:S,xya:S,yya:S
+yxd:S | yyd:S | xxd:L,xxa:L,xya:L,yya:L
+yxd:S | yyd:S | xxd:L,xxa:L,xya:L,yya:R
+yxd:R | yyd:S | xxd:L,xxa:L,xya:L,yya:L
+yxd:R | yyd:S | xxd:L,xxa:L,xya:L,yya:R
+yxd:R | yyd:R | xxd:L,xxa:L,xya:L,yya:L
+xxd:S | yxd:S,yyd:S | xxa:S,xya:S,yya:S
+xxd:L | yxd:S,yyd:S | xxa:S,xya:S,yya:S
+xxd:S,yxd:S,yyd:S | xxa:S,xya:S,yya:S
+yxd:S,yyd:S | xxd:S,xxa:S,xya:S,yya:S
+yxd:L,yyd:L | xxd:S,xxa:S,xya:S,yya:S
+yxd:R,yyd:L | xxd:S,xxa:S,xya:S,yya:S
+yxd:R,yyd:R | xxd:S,xxa:S,xya:S,yya:S
+yxd:S,yyd:S | xxd:L,xxa:L,xya:L,yya:L
+yxd:S,yyd:S | xxd:L,xxa:L,xya:L,yya:R
+yxd:R,yyd:R | xxd:L,xxa:L,xya:L,yya:L
+yyd:S | xxd:S,yxd:S,xxa:S,xya:S,yya:S
+yyd:L | xxd:S,yxd:S,xxa:S,xya:S,yya:S
+yyd:R | xxd:S,yxd:S,xxa:S,xya:S,yya:S
+yyd:S | xxd:L,yxd:L,xxa:L,xya:L,yya:L
+yyd:S | xxd:L,yxd:L,xxa:L,xya:L,yya:R
+yyd:R | xxd:L,yxd:L,xxa:L,xya:L,yya:L
+yyd:S | xxd:L,yxd:R,xxa:L,xya:L,yya:L
+yyd:S | xxd:L,yxd:R,xxa:L,xya:L,yya:R
+yyd:R | xxd:L,yxd:R,xxa:L,xya:L,yya:L
+xxd:S | yxd:S | yyd:S,xxa:S,xya:S,yya:S
+xxd:S | yxd:S | yyd:R,xxa:L,xya:R,yya:R
+xxd:S | yxd:S | yyd:R,xxa:R,xya:R,yya:R
+xxd:S | yxd:L | yyd:S,xxa:S,xya:S,yya:S
+xxd:S | yxd:L | yyd:R,xxa:L,xya:R,yya:R
+xxd:S | yxd:L | yyd:R,xxa:R,xya:R,yya:R
+xxd:S | yxd:R | yyd:S,xxa:S,xya:S,yya:S
+xxd:L | yxd:S | yyd:S,xxa:S,xya:S,yya:S
+xxd:L | yxd:L | yyd:S,xxa:S,xya:S,yya:S
+xxd:L | yxd:L | yyd:R,xxa:L,xya:R,yya:R
+xxd:L | yxd:L | yyd:R,xxa:R,xya:R,yya:R
+xxd:R | yxd:S | yyd:S,xxa:S,xya:S,yya:S
+xxd:R | yxd:L | yyd:S,xxa:S,xya:S,yya:S
+xxd:S,yxd:S | yyd:S,xxa:S,xya:S,yya:S
+xxd:S,yxd:S | yyd:R,xxa:L,xya:R,yya:R
+xxd:S,yxd:S | yyd:R,xxa:R,xya:R,yya:R
+xxd:L,yxd:L | yyd:S,xxa:S,xya:S,yya:S
+xxd:L,yxd:L | yyd:R,xxa:L,xya:R,yya:R
+xxd:L,yxd:L | yyd:R,xxa:R,xya:R,yya:R
+xxd:R,yxd:L | yyd:S,xxa:S,xya:S,yya:S
+xxd:R,yxd:R | yyd:S,xxa:S,xya:S,yya:S
+yxd:S | xxd:S,yyd:S,xxa:S,xya:S,yya:S
+yxd:L | xxd:S,yyd:S,xxa:S,xya:S,yya:S
+yxd:R | xxd:S,yyd:S,xxa:S,xya:S,yya:S
+yxd:S | xxd:L,yyd:L,xxa:L,xya:L,yya:L
+yxd:S | xxd:L,yyd:R,xxa:L,xya:L,yya:L
+yxd:S | xxd:L,yyd:R,xxa:L,xya:L,yya:R
+yxd:S | xxd:L,yyd:R,xxa:L,xya:R,yya:R
+yxd:S | xxd:L,yyd:R,xxa:R,xya:R,yya:R
+yxd:L | xxd:L,yyd:R,xxa:L,xya:L,yya:R
+yxd:L | xxd:L,yyd:R,xxa:L,xya:R,yya:R
+yxd:L | xxd:L,yyd:R,xxa:R,xya:R,yya:R
+yxd:R | xxd:L,yyd:L,xxa:L,xya:L,yya:L
+yxd:R | xxd:L,yyd:L,xxa:L,xya:L,yya:R
+yxd:R | xxd:L,yyd:R,xxa:L,xya:L,yya:L
+yxd:R | xxd:L,yyd:R,xxa:L,xya:L,yya:R
+yxd:R | xxd:L,yyd:R,xxa:L,xya:R,yya:R
+yxd:S | xxd:R,yyd:R,xxa:R,xya:R,yya:R
+yxd:L | xxd:R,yyd:R,xxa:L,xya:R,yya:R
+yxd:L | xxd:R,yyd:R,xxa:R,xya:R,yya:R
+xxd:S | yxd:S,yyd:S,xxa:S,xya:S,yya:S
+xxd:S | yxd:L,yyd:R,xxa:L,xya:R,yya:R
+xxd:S | yxd:L,yyd:R,xxa:R,xya:R,yya:R
+xxd:S | yxd:R,yyd:R,xxa:L,xya:R,yya:R
+xxd:S | yxd:R,yyd:R,xxa:R,xya:R,yya:R
+xxd:L | yxd:S,yyd:S,xxa:S,xya:S,yya:S
+xxd:L | yxd:L,yyd:R,xxa:R,xya:R,yya:R
+xxd:L | yxd:R,yyd:R,xxa:R,xya:R,yya:R
+xxd:R | yxd:S,yyd:S,xxa:S,xya:S,yya:S
+xxd:S,yxd:S,yyd:S,xxa:S,xya:S,yya:S
+xxd:L,yxd:L,yyd:L,xxa:L,xya:L,yya:L
+xxd:L,yxd:L,yyd:L,xxa:L,xya:L,yya:R
+xxd:L,yxd:L,yyd:R,xxa:L,xya:L,yya:L
+xxd:L,yxd:L,yyd:R,xxa:L,xya:L,yya:R
+xxd:L,yxd:L,yyd:R,xxa:L,xya:R,yya:R
+xxd:L,yxd:L,yyd:R,xxa:R,xya:R,yya:R
+xxd:L,yxd:R,yyd:L,xxa:L,xya:L,yya:L
+xxd:L,yxd:R,yyd:L,xxa:L,xya:L,yya:R
+xxd:L,yxd:R,yyd:R,xxa:L,xya:L,yya:L
+xxd:L,yxd:R,yyd:R,xxa:L,xya:L,yya:R
+xxd:L,yxd:R,yyd:R,xxa:L,xya:R,yya:R
+xxd:L,yxd:R,yyd:R,xxa:R,xya:R,yya:R
+xxd:R,yxd:L,yyd:R,xxa:L,xya:R,yya:R
+xxd:R,yxd:L,yyd:R,xxa:R,xya:R,yya:R
+xxd:R,yxd:R,yyd:R,xxa:L,xya:R,yya:R
+xxd:R,yxd:R,yyd:R,xxa:R,xya:R,yya:R

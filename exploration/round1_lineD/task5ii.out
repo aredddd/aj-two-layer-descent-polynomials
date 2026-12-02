@@ -1,0 +1,45 @@
+== full 3-variable stability (r,sigma,t): #fails/300
+(2, 2) G: 20 Phi': 15 [([Fraction(9, 2), Fraction(11, 3), Fraction(7, 1)], [Fraction(5, 2), Fraction(1, 4163), Fraction(9, 2)])] [([Fraction(29, 5), Fraction(18, 5), Fraction(5, 1)], [Fraction(2693, 1), Fraction(1, 2), Fraction(1806, 1)])]
+(3, 2) G: 26 Phi': 16 [([Fraction(1, 2), Fraction(10, 3), Fraction(-3, 1)], [Fraction(1119, 1), Fraction(3057, 1), Fraction(4, 3)])] [([Fraction(-37, 3), Fraction(39, 2), Fraction(-31, 6)], [Fraction(1, 1), Fraction(3, 1), Fraction(1, 1)])]
+(2, 3) G: 21 Phi': 25 [([Fraction(13, 4), Fraction(31, 4), Fraction(-23, 2)], [Fraction(3750, 1), Fraction(1518, 1), Fraction(3, 1)])] [([Fraction(40, 7), Fraction(7, 2), Fraction(1, 2)], [Fraction(1286, 1), Fraction(5, 1), Fraction(3777, 1)])]
+(3, 3) G: 20 Phi': 28 [([Fraction(-33, 7), Fraction(3, 1), Fraction(2, 3)], [Fraction(1, 4), Fraction(1, 849), Fraction(9, 4)])] [([Fraction(-5, 2), Fraction(19, 8), Fraction(1, 1)], [Fraction(1, 1), Fraction(1, 1918), Fraction(1, 4)])]
+(4, 3) G: 45 Phi': 29 [([Fraction(-11, 4), Fraction(22, 1), Fraction(-37, 6)], [Fraction(4754, 1), Fraction(3, 2), Fraction(1484, 1)])] [([Fraction(-12, 7), Fraction(-1, 1), Fraction(-2, 1)], [Fraction(1, 1125), Fraction(1, 389), Fraction(1, 4514)])]
+(3, 4) G: 50 Phi': 31 [([Fraction(1, 2), Fraction(31, 6), Fraction(28, 3)], [Fraction(1, 1), Fraction(1, 4), Fraction(3, 2)])] [([Fraction(-15, 7), Fraction(26, 3), Fraction(-27, 7)], [Fraction(1, 1253), Fraction(8, 3), Fraction(1, 3680)])]
+(4, 4) G: 40 Phi': 38 [([Fraction(-5, 2), Fraction(25, 6), Fraction(-1, 1)], [Fraction(717, 1), Fraction(1, 3198), Fraction(1, 3499)])] [([Fraction(-11, 1), Fraction(15, 1), Fraction(37, 3)], [Fraction(3, 4), Fraction(1, 1959), Fraction(7, 2)])]
+== slices sigma=alpha*r+beta*t : fails/200 for G | Phi'
+alpha=0 beta=0 : 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0
+alpha=0 beta=1/4 : 0|0 1|0 0|0 0|0 6|0 0|0 0|0 16|0 0|0 0|0
+alpha=0 beta=1/2 : 0|0 2|0 0|0 0|0 5|0 0|0 0|0 6|0 0|0 0|0
+alpha=0 beta=1 : 0|0 2|0 0|0 0|0 7|0 0|0 0|0 7|0 0|0 0|0
+alpha=0 beta=2 : 0|0 2|0 0|0 0|0 0|0 0|0 0|0 12|0 0|0 0|0
+alpha=0 beta=4 : 0|0 2|0 0|0 0|0 4|0 0|0 0|0 10|0 0|0 0|0
+alpha=1/4 beta=0 : 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0
+alpha=1/4 beta=1/4 : 0|0 1|0 0|0 0|0 3|0 0|0 0|0 11|0 0|0 0|0
+alpha=1/4 beta=1/2 : 0|0 4|0 0|0 0|0 5|0 0|0 0|0 6|0 0|0 0|0
+alpha=1/4 beta=1 : 0|0 2|0 0|0 0|0 8|0 0|0 0|0 10|0 0|0 0|0
+alpha=1/4 beta=2 : 0|0 7|0 0|0 0|0 0|0 0|0 0|0 6|0 0|0 0|0
+alpha=1/4 beta=4 : 0|0 1|0 0|0 0|0 3|0 0|0 0|0 5|0 0|0 0|0
+alpha=1/2 beta=0 : 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0
+alpha=1/2 beta=1/4 : 0|0 2|0 0|0 0|0 5|0 0|0 0|0 14|0 0|0 0|0
+alpha=1/2 beta=1/2 : 0|0 1|0 0|0 0|0 9|0 0|0 0|0 14|0 0|0 0|0
+alpha=1/2 beta=1 : 0|0 3|0 0|0 0|0 4|0 0|0 0|0 5|0 0|0 0|0
+alpha=1/2 beta=2 : 0|0 2|0 0|0 0|0 6|0 0|0 0|0 10|0 0|0 0|0
+alpha=1/2 beta=4 : 0|0 2|0 0|0 0|0 2|0 0|0 0|0 4|0 0|0 0|0
+alpha=1 beta=0 : 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0
+alpha=1 beta=1/4 : 0|0 4|0 0|0 0|0 12|0 0|0 0|0 22|0 0|0 0|0
+alpha=1 beta=1/2 : 0|0 2|0 0|0 0|0 3|0 0|0 0|0 14|0 0|0 0|0
+alpha=1 beta=1 : 0|0 4|0 0|0 0|0 3|0 0|0 0|0 7|0 0|0 0|0
+alpha=1 beta=2 : 0|0 6|0 0|0 0|0 6|0 0|0 0|0 11|0 0|0 0|0
+alpha=1 beta=4 : 0|0 1|0 0|0 0|0 1|0 0|0 0|0 4|0 0|0 0|0
+alpha=2 beta=0 : 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0
+alpha=2 beta=1/4 : 0|0 1|0 0|0 0|0 6|0 0|0 0|0 19|0 0|0 0|0
+alpha=2 beta=1/2 : 0|0 1|0 0|0 0|0 13|0 0|0 0|0 17|0 0|0 0|0
+alpha=2 beta=1 : 0|0 1|0 0|0 0|0 7|0 0|0 0|0 13|0 0|0 0|0
+alpha=2 beta=2 : 0|0 3|0 0|0 0|0 11|0 0|0 0|0 6|0 0|0 0|0
+alpha=2 beta=4 : 0|0 4|0 0|0 0|0 7|0 0|0 0|0 8|0 0|0 0|0
+alpha=4 beta=0 : 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0 0|0
+alpha=4 beta=1/4 : 0|0 2|0 0|0 0|0 10|0 0|0 0|0 11|0 0|0 0|0
+alpha=4 beta=1/2 : 0|0 1|0 0|0 0|0 5|0 0|0 0|0 10|0 0|0 0|0
+alpha=4 beta=1 : 0|0 1|0 0|0 0|0 12|0 0|0 0|0 15|0 0|0 0|0
+alpha=4 beta=2 : 0|0 3|0 0|0 0|0 1|0 0|0 0|0 14|0 0|0 0|0
+alpha=4 beta=4 : 0|0 4|0 0|0 0|0 3|0 0|0 0|0 8|0 0|0 0|0

@@ -1,0 +1,19 @@
+ve o (3, 2) T=6000 fails=4 first counterexample (base,dir,#real,deg): ([3, -7, 8, 1], [4, 9, 9, 2], 4, 6)
+nv o (2, 3) T=10000 fails=0  
+nv d (2, 2) T=30000 fails=0  
+nv o (3, 4) T=5000 fails=0  
+Z o (4, 1) T=10000 fails=0  
+Z o (4, 2) T=8000 fails=0  
+Z o (5, 2) T=5000 fails=0  
+Z o (4, 3) T=5000 fails=0  
+nv d (5, 5) T=1500 fails=0  
+Z d (3, 3) T=10000 fails=0  
+nv d (3, 3) T=20000 fails=0  
+nv d (4, 4) T=6000 fails=0  
+Z o (3, 2) T=20000 fails=0  
+vb o (3, 2) T=8000 fails=4 first counterexample (base,dir,#real,deg): ([-11, 11, -8, -4], [10, 3, 6, 4], 5, 7)
+nv o (3, 2) T=4000 fails=44 first counterexample (base,dir,#real,deg): ([1, 5, -1, 0], [0, 0, 0, 1], 2, 4)
+ve o (2, 1) T=20000 fails=0  
+ve o (4, 2) T=3000 fails=0  
+ve d (3, 3) T=6000 fails=0  
+ve o (2, 3) T=6000 fails=0  

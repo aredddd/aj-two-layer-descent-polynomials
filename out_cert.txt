@@ -1,0 +1,27 @@
+control 1+rt (unstable) FAILED deg_u=2 deg Delta=2 #real roots of Delta=2 samples=3 (interp 0.0s, total 0.0s)
+False
+control F_{3,2}(r,t) plain (claimed unstable) FAILED deg_u=3 deg Delta=6 #real roots of Delta=2 samples=3 (interp 0.0s, total 0.0s)
+False
+r+3t+rt CERTIFIED deg_u=2 deg Delta=2 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+True
+control u^2+s u+1 (not RR for |s|<2) FAILED deg_u=2 deg Delta=2 #real roots of Delta=2 samples=3 (interp 0.0s, total 0.0s)
+False
+Descartes prover self-test ok (215/400 rootless)
+A: Q_{2,2}(s,1,r)/r CERTIFIED deg_u=3 deg Delta=6, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.0s total 0.0s)
+A: Q_{3,3}(s,1,r)/r CERTIFIED deg_u=5 deg Delta=20, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.0s total 0.0s)
+A: Q_{4,4}(s,1,r)/r CERTIFIED deg_u=7 deg Delta=42, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.0s total 0.0s)
+A: Q_{5,5}(s,1,r)/r CERTIFIED deg_u=9 deg Delta=72, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.1s total 0.1s)
+A: Q_{6,6}(s,1,r)/r CERTIFIED deg_u=11 deg Delta=110, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.4s total 0.4s)
+A: Q_{7,7}(s,1,r)/r CERTIFIED deg_u=13 deg Delta=156, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 1.3s total 1.4s)
+A: Q_{8,8}(s,1,r)/r CERTIFIED deg_u=15 deg Delta=210, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 4.1s total 4.3s)
+Descartes prover self-test ok (215/400 rootless)
+B/D: F_{2,2}(r,t) CERTIFIED deg_u=2 deg Delta=2, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.0s total 0.0s)
+B/D: F_{3,3}(r,t) CERTIFIED deg_u=4 deg Delta=8, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.0s total 0.0s)
+B/D: F_{4,4}(r,t) CERTIFIED deg_u=6 deg Delta=18, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.0s total 0.0s)
+B/D: F_{5,5}(r,t) CERTIFIED deg_u=8 deg Delta=32, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.0s total 0.0s)
+B/D: F_{6,6}(r,t) CERTIFIED deg_u=10 deg Delta=50, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.2s total 0.2s)
+B/D: F_{7,7}(r,t) CERTIFIED deg_u=12 deg Delta=72, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.5s total 0.5s)
+B/D: F_{8,8}(r,t) CERTIFIED deg_u=14 deg Delta=98, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 1.5s total 1.8s)
+B/D: F_{9,9}(r,t) CERTIFIED deg_u=16 deg Delta=128, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 4.1s total 6.1s)
+B/D: F_{10,10}(r,t) CERTIFIED deg_u=18 deg Delta=162, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 10.6s total 23.9s)
+B/D: F_{11,11}(r,t) CERTIFIED deg_u=20 deg Delta=200, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 25.6s total 119.4s)

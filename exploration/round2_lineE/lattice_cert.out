@@ -1,0 +1,101 @@
+n=2 k=0 j=1 |W|=2 done
+n=2 k=1 j=1 |W|=3 done
+n=2 k=1 j=2 |W|=2 done
+n=2 k=2 j=1 |W|=5 done
+n=2 k=2 j=2 |W|=3 done
+n=2 k=2 j=3 |W|=2 done
+n=3 k=0 j=1 |W|=6 done
+n=3 k=1 j=1 |W|=12 done
+n=3 k=1 j=2 |W|=6 done
+n=3 k=2 j=1 |W|=26 done
+n=3 k=2 j=2 |W|=12 done
+n=3 k=2 j=3 |W|=6 done
+n=3 k=3 j=1 |W|=61 done
+n=3 k=3 j=2 |W|=26 done
+n=3 k=3 j=3 |W|=12 done
+n=3 k=3 j=4 |W|=6 done
+n=4 k=0 j=1 |W|=24 done
+n=4 k=1 j=1 |W|=60 done
+n=4 k=1 j=2 |W|=24 done
+n=4 k=2 j=1 |W|=160 done
+n=4 k=2 j=2 |W|=60 done
+n=4 k=2 j=3 |W|=24 done
+n=4 k=3 j=1 |W|=455 done
+n=4 k=3 j=2 |W|=160 done
+n=4 k=3 j=3 |W|=60 done
+n=4 k=3 j=4 |W|=24 done
+n=4 k=4 j=1 |W|=1379 done
+n=4 k=4 j=2 |W|=455 done
+n=4 k=4 j=3 |W|=160 done
+n=4 k=4 j=4 |W|=60 done
+n=4 k=4 j=5 |W|=24 done
+n=5 k=0 j=1 |W|=120 done
+n=5 k=1 j=1 |W|=360 done
+n=5 k=1 j=2 |W|=120 done
+n=5 k=2 j=1 |W|=1140 done
+n=5 k=2 j=2 |W|=360 done
+n=5 k=2 j=3 |W|=120 done
+n=5 k=3 j=1 |W|=3810 done
+n=5 k=3 j=2 |W|=1140 done
+n=5 k=3 j=3 |W|=360 done
+n=5 k=3 j=4 |W|=120 done
+n=5 k=4 j=1 |W|=13434 done
+n=5 k=4 j=2 |W|=3810 done
+n=5 k=4 j=3 |W|=1140 done
+n=5 k=4 j=4 |W|=360 done
+n=5 k=4 j=5 |W|=120 done
+n=5 k=5 j=1 |W|=49946 done
+n=5 k=5 j=2 |W|=13434 done
+n=5 k=5 j=3 |W|=3810 done
+n=5 k=5 j=4 |W|=1140 done
+n=5 k=5 j=5 |W|=360 done
+n=5 k=5 j=6 |W|=120 done
+certified 160 of 208
+(2, 0, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(2, 1, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(2, 1, 2, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(2, 2, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(2, 2, 2, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(3, 0, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(3, 1, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(3, 1, 2, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(3, 2, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(3, 2, 2, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(3, 2, 3, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(3, 3, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(3, 3, 2, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(3, 3, 3, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(4, 0, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(4, 1, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(4, 1, 2, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(4, 2, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(4, 2, 2, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(4, 2, 3, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(4, 3, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(4, 3, 2, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(4, 3, 3, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(4, 3, 4, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(4, 4, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(4, 4, 2, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(4, 4, 3, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(4, 4, 4, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 0, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 1, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 1, 2, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 2, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 2, 2, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 2, 3, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 3, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 3, 2, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 3, 3, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 3, 4, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 4, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 4, 2, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 4, 3, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 4, 4, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 4, 5, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 5, 1, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 5, 2, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 5, 3, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 5, 4, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')
+(5, 5, 5, 'se', 'FAILED/INCONCLUSIVE: Delta identically 0: INCONCLUSIVE')

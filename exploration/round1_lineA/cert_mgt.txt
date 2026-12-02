@@ -1,0 +1,4 @@
+(3, 2) d=4 deg Disc=12, distinct real roots of Disc: 0, samples tested: 1, certified=True, 0.0s
+(4, 3) d=6 deg Disc=30, distinct real roots of Disc: 0, samples tested: 1, certified=True, 1.5s
+(4, 2) d=5 deg Disc=20, distinct real roots of Disc: 0, samples tested: 1, certified=True, 0.1s
+(5, 4) d=8 deg Disc=56, distinct real roots of Disc: 0, samples tested: 1, certified=True, 270.5s

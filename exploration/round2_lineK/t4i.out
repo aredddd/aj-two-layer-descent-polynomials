@@ -1,0 +1,13 @@
+n=2 Res_t(p_n,p_{n+1}): degree in k 3 (after removing k^1), #roots k>0: 0 ; sample k=1: <<  => p_n(k)<<p_{n+1}(k) for all real k>0: True  0s
+n=3 Res_t(p_n,p_{n+1}): degree in k 10 (after removing k^2), #roots k>0: 0 ; sample k=1: <<  => p_n(k)<<p_{n+1}(k) for all real k>0: True  0s
+n=4 Res_t(p_n,p_{n+1}): degree in k 21 (after removing k^3), #roots k>0: 0 ; sample k=1: <<  => p_n(k)<<p_{n+1}(k) for all real k>0: True  0s
+n=5 Res_t(p_n,p_{n+1}): degree in k 36 (after removing k^4), #roots k>0: 0 ; sample k=1: <<  => p_n(k)<<p_{n+1}(k) for all real k>0: True  0s
+n=6 Res_t(p_n,p_{n+1}): degree in k 55 (after removing k^5), #roots k>0: 0 ; sample k=1: <<  => p_n(k)<<p_{n+1}(k) for all real k>0: True  2s
+n=7 Res_t(p_n,p_{n+1}): degree in k 78 (after removing k^6), #roots k>0: 0 ; sample k=1: <<  => p_n(k)<<p_{n+1}(k) for all real k>0: True  14s
+n=8 Res_t(p_n,p_{n+1}): degree in k 105 (after removing k^7), #roots k>0: 0 ; sample k=1: <<  => p_n(k)<<p_{n+1}(k) for all real k>0: True  81s
+n=3 Res_t(p_n(k),p_n(k+1)): deg 4, k^0 factor, #roots k>0: 0, R(0)!=0: True ; sample: p_n(1)<<p_n(0) => p_n(k+1)<<p_n(k) all real k>=0: True 0s
+n=4 Res_t(p_n(k),p_n(k+1)): deg 12, k^0 factor, #roots k>0: 0, R(0)!=0: True ; sample: p_n(1)<<p_n(0) => p_n(k+1)<<p_n(k) all real k>=0: True 0s
+n=5 Res_t(p_n(k),p_n(k+1)): deg 24, k^0 factor, #roots k>0: 0, R(0)!=0: True ; sample: p_n(1)<<p_n(0) => p_n(k+1)<<p_n(k) all real k>=0: True 0s
+n=6 Res_t(p_n(k),p_n(k+1)): deg 40, k^0 factor, #roots k>0: 0, R(0)!=0: True ; sample: p_n(1)<<p_n(0) => p_n(k+1)<<p_n(k) all real k>=0: True 0s
+n=7 Res_t(p_n(k),p_n(k+1)): deg 60, k^0 factor, #roots k>0: 0, R(0)!=0: True ; sample: p_n(1)<<p_n(0) => p_n(k+1)<<p_n(k) all real k>=0: True 4s
+n=8 Res_t(p_n(k),p_n(k+1)): deg 84, k^0 factor, #roots k>0: 0, R(0)!=0: True ; sample: p_n(1)<<p_n(0) => p_n(k+1)<<p_n(k) all real k>=0: True 25s

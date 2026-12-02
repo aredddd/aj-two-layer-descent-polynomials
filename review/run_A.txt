@@ -1,0 +1,9 @@
+Descartes prover self-test ok (215/400 rootless)
+A: Q_{2,2}(s,1,r)/r CERTIFIED deg_u=3 deg Delta=6, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.0s total 0.0s)
+A: Q_{3,3}(s,1,r)/r CERTIFIED deg_u=5 deg Delta=20, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.0s total 0.0s)
+A: Q_{4,4}(s,1,r)/r CERTIFIED deg_u=7 deg Delta=42, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.0s total 0.0s)
+A: Q_{5,5}(s,1,r)/r CERTIFIED deg_u=9 deg Delta=72, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.1s total 0.1s)
+A: Q_{6,6}(s,1,r)/r CERTIFIED deg_u=11 deg Delta=110, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.4s total 0.5s)
+A: Q_{7,7}(s,1,r)/r CERTIFIED deg_u=13 deg Delta=156, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 1.5s total 1.6s)
+A: Q_{8,8}(s,1,r)/r CERTIFIED deg_u=15 deg Delta=210, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 3.9s total 4.1s)
+python3 scripts/mycert2.py A 2 8  6.57s user 0.05s system 97% cpu 6.781 total

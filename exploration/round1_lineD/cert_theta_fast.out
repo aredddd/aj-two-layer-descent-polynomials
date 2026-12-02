@@ -1,0 +1,9 @@
+Theta_{2,2}(r,t)/t STABLE (certified) deg=2 discdeg=2 interp 0.0s total 0.0s
+Theta_{3,3}(r,t)/t STABLE (certified) deg=4 discdeg=8 interp 0.0s total 0.0s
+Theta_{4,4}(r,t)/t STABLE (certified) deg=6 discdeg=18 interp 0.0s total 0.0s
+Theta_{5,5}(r,t)/t STABLE (certified) deg=8 discdeg=32 interp 0.0s total 0.0s
+Theta_{6,6}(r,t)/t STABLE (certified) deg=10 discdeg=50 interp 0.1s total 0.1s
+Theta_{7,7}(r,t)/t STABLE (certified) deg=12 discdeg=72 interp 0.3s total 0.3s
+Theta_{8,8}(r,t)/t STABLE (certified) deg=14 discdeg=98 interp 1.0s total 1.3s
+Theta_{9,9}(r,t)/t STABLE (certified) deg=16 discdeg=128 interp 3.5s total 5.4s
+Theta_{10,10}(r,t)/t STABLE (certified) deg=18 discdeg=162 interp 11.2s total 24.7s

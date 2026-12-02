@@ -1,0 +1,20 @@
+shapes [(3, 1), (3, 2), (4, 1), (4, 2), (4, 3), (5, 2), (5, 3), (5, 4), (6, 2), (6, 3)]
+  len            4o   4o   5r   6.   6.   7.   8.   8.   8.   9.  
+  des            3o   4r   4r   5r   6.   6.   7.   8.   7r   8.  
+  asc            3B   3B   4r   4r   5r   5r   6r   7r   6r   7.  
+  des,asc        5o   6r   9r   11r  14r  17r  21r  26r  24r  29r 
+  xs             3B   3o   4r   4.   4r   5.   5.   5r   6.   6.  
+  ys             2F   3r   2F   3r   4r   3r   4r   5r   3r   4r  
+  slots(+0,+1)   5o   6r   9r   11r  14r  17r  21r  26r  24r  29r 
+  nbr            3B   3o   4o   4o   4o   5r   5o   5o   6r   6r  
+  nbrtype        2B   2B   2B   2B   2B   2B   2B   2B   2B   2B  
+shapes [(1, 3), (2, 3), (1, 4), (2, 4), (3, 4), (2, 5), (3, 5), (4, 5), (2, 6), (3, 6)]
+  len            4.   5.   5.   6.   7.   7.   8.   9.   8.   9.  
+  des            2F   3r   3r   4r   5r   5r   6r   7r   6r   7r  
+  asc            3B   4r   4r   5r   6r   6r   7r   8.   7r   8r  
+  des,asc        6r   8r   10r  13r  17r  19r  24r  30r  26r  32r 
+  xs             2B   3r   2B   3r   4r   3r   4r   5r   3r   4r  
+  ys             3.   3B   4.   4.   4r   5.   5.   5r   6.   6.  
+  slots(+0,+1)   6r   6r   10r  11r  10r  17r  16r  15r  24r  23r 
+  nbr            4o   5B   5o   6o   7r   7o   8r   9r   8o   9r  
+  nbrtype        3r   3B   3r   3r   3B   3r   3r   3B   3r   3r  

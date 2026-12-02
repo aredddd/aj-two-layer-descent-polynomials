@@ -1,0 +1,4 @@
+9 kops,dt<=2,k^<=3,t^<=2+d, n^<=1 pooled n=2..13: rows 1562 unknowns 864
+   rank 600 consistent False 52s
+9 kops,dt<=3,k^<=2,t^<=1+d, n^<=1 pooled n=2..13: rows 1316 unknowns 756
+   rank 532 consistent False 35s

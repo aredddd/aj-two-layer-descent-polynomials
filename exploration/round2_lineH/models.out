@@ -1,0 +1,4 @@
+own brute F_n(r,t) == lineJ DP for n<=5
+x-level model n=2,3 k<=3: True True
+y-level (mirror compartment) model n=2 (l<=4), n=3 (l<=3), n=4 (l<=2): True True True
+two-sided model n=2,3, k,l<=2: True True

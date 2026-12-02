@@ -1,0 +1,5 @@
+positive=True: C_r samples 2344, counterexamples 0
+signed P coeffs (A,B,C,E,F,H)= (-2, -5, 9, 6, 1, -6) has C_r on grid; D P = (-9, 7, 19, 0, 1, -12) violates at (disc,mu,lam)= (Fraction(-71, 1), Fraction(0, 1), Fraction(0, 1))
+signed P coeffs (A,B,C,E,F,H)= (0, -4, 5, 9, -5, -2) has C_r on grid; D P = (-4, 14, 5, 0, -5, -4) violates at (disc,mu,lam)= (Fraction(-39, 1), Fraction(0, 1), Fraction(0, 1))
+signed P coeffs (A,B,C,E,F,H)= (-2, 0, 5, 9, -5, -1) has C_r on grid; D P = (-4, 18, 5, 0, -5, -2) violates at (disc,mu,lam)= (Fraction(-7, 1), Fraction(0, 1), Fraction(0, 1))
+positive=False: C_r samples 3841, counterexamples 133

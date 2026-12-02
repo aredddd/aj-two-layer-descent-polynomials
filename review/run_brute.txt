@@ -1,0 +1,34 @@
+sanity: [0, 4, 1] [0, 9, 15, 2] [0, 3, 37, 20, 1] [0, 1, 12, 2]
+F_{2,2}(r,t) = {(0, 1): 3, (1, 0): 1, (1, 1): 1}
+== (A) Lemma 1: H_{m,n+1} = (t+u)H + tu(dt+du+dw)H
+ holds for [(1, 1), (1, 2), (1, 3), (1, 4), (1, 5), (1, 6), (1, 7), (2, 2), (2, 3), (2, 4), (2, 5), (2, 6), (3, 3), (3, 4), (3, 5), (4, 4)]
+ FAILS for [(2, 1), (3, 1), (3, 2), (4, 1), (4, 2), (4, 3), (5, 1), (5, 2), (5, 3), (6, 1), (6, 2), (7, 1)]
+ all n>=m hold: True
+== (A) G+ = d_r[(r+a)(r+b)G] and Q+ = r(1+a d_r)(1+b d_r)Q, D=[r^1]Q(t,1,r)
+ all ok (n>=m, m+n+1<=9); D=[r]Q(t,1,r) ok and Q coefficients >0 for all shapes
+== (B) W_n=F_{n,n}, W_{m+1}=E_{m+1}W_m, D_{m,n}=W_m(t,t)
+ (m,n)= (1, 1) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: True | deg_r W= 0 <=m-1: True | min coeff 1
+ (m,n)= (2, 1) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: False | deg_r W= 1 <=m-1: True | min coeff 2
+ (m,n)= (3, 1) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: False | deg_r W= 2 <=m-1: True | min coeff 2
+ (m,n)= (4, 1) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: False | deg_r W= 3 <=m-1: True | min coeff 2
+ (m,n)= (5, 1) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: False | deg_r W= 4 <=m-1: True | min coeff 2
+ (m,n)= (6, 1) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: False | deg_r W= 5 <=m-1: True | min coeff 2
+ (m,n)= (7, 1) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: False | deg_r W= 6 <=m-1: True | min coeff 2
+ (m,n)= (8, 1) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: False | deg_r W= 7 <=m-1: True | min coeff 2
+ (m,n)= (2, 2) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: True | deg_r W= 1 <=m-1: True | min coeff 1
+ (m,n)= (3, 2) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: False | deg_r W= 2 <=m-1: True | min coeff 1
+ (m,n)= (4, 2) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: False | deg_r W= 3 <=m-1: True | min coeff 1
+ (m,n)= (5, 2) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: False | deg_r W= 4 <=m-1: True | min coeff 1
+ (m,n)= (6, 2) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: False | deg_r W= 5 <=m-1: True | min coeff 1
+ (m,n)= (7, 2) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: False | deg_r W= 6 <=m-1: True | min coeff 1
+ (m,n)= (3, 3) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: True | deg_r W= 2 <=m-1: True | min coeff 1
+ (m,n)= (4, 3) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: False | deg_r W= 3 <=m-1: True | min coeff 1
+ (m,n)= (5, 3) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: False | deg_r W= 4 <=m-1: True | min coeff 1
+ (m,n)= (6, 3) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: False | deg_r W= 5 <=m-1: True | min coeff 1
+ (m,n)= (4, 4) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: True | deg_r W= 3 <=m-1: True | min coeff 1
+ (m,n)= (5, 4) W(t,t)==D: True | t*W==Theta(brute): True | W==F_{m,n}(r,t) itself: False | deg_r W= 4 <=m-1: True | min coeff 1
+== alt reading check: E_m instead of E_{m+1} (should fail)
+  E_2 F_22 diag [0, 1, 8, 1] vs D_32 [0, 1, 12, 2] ; E_3: [0, 1, 12, 2]
+== NOTES fact 3: F_{m+1}=E_m F + F^x + t F^y (true bivariate F), m>=n
+ ok
+python3 scripts/brute.py 9  0.99s user 0.01s system 99% cpu 1.003 total

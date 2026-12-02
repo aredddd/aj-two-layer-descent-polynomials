@@ -1,0 +1,12 @@
+Descartes prover self-test ok (215/400 rootless)
+B/D: F_{2,2}(r,t) CERTIFIED deg_u=2 deg Delta=2, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.0s total 0.0s)
+B/D: F_{3,3}(r,t) CERTIFIED deg_u=4 deg Delta=8, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.0s total 0.0s)
+B/D: F_{4,4}(r,t) CERTIFIED deg_u=6 deg Delta=18, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.0s total 0.0s)
+B/D: F_{5,5}(r,t) CERTIFIED deg_u=8 deg Delta=32, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.0s total 0.0s)
+B/D: F_{6,6}(r,t) CERTIFIED deg_u=10 deg Delta=50, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.2s total 0.2s)
+B/D: F_{7,7}(r,t) CERTIFIED deg_u=12 deg Delta=72, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 0.5s total 0.5s)
+B/D: F_{8,8}(r,t) CERTIFIED deg_u=14 deg Delta=98, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 1.5s total 1.8s)
+B/D: F_{9,9}(r,t) CERTIFIED deg_u=16 deg Delta=128, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 4.1s total 6.1s)
+B/D: F_{10,10}(r,t) CERTIFIED deg_u=18 deg Delta=162, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 10.5s total 23.8s)
+B/D: F_{11,11}(r,t) CERTIFIED deg_u=20 deg Delta=200, Delta has no real root (Descartes), sample s=0 has d simple real roots (interp 26.9s total 133.2s)
+python3 scripts/mycert2.py B 2 11  188.27s user 3.12s system 96% cpu 3:19.00 total

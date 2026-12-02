@@ -1,0 +1,99 @@
+Phi_2(k=1;rho,u) CERTIFIED deg_u=1 deg Delta=0 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_2(k=2;rho,u) CERTIFIED deg_u=1 deg Delta=0 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_2(k=3;rho,u) CERTIFIED deg_u=1 deg Delta=0 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_2(k=4;rho,u) CERTIFIED deg_u=1 deg Delta=0 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_2(k=5;rho,u) CERTIFIED deg_u=1 deg Delta=0 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_2(k=7;rho,u) CERTIFIED deg_u=1 deg Delta=0 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_2(k=10;rho,u) CERTIFIED deg_u=1 deg Delta=0 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_2(k=7;rho,u) CERTIFIED deg_u=1 deg Delta=0 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+H_2(r,t0=1/7,w) CERTIFIED deg_u=1 deg Delta=0 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+H_2(r,t0=1,w) CERTIFIED deg_u=1 deg Delta=0 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+H_2(r,t0=5,w) CERTIFIED deg_u=1 deg Delta=0 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+   H_2(r,t,w0=1/3) in (r,t): line fails 0/150
+   H_2(r,t,w0=1) in (r,t): line fails 0/150
+   H_2(r,t,w0=4) in (r,t): line fails 14/150
+   H_2(r0=1/3,t,w) in (t,w): line fails 0/150
+   H_2(r0=1,t,w) in (t,w): line fails 0/150
+   H_2(r0=4,t,w) in (t,w): line fails 0/150
+Phi_3(k=1;rho,u) CERTIFIED deg_u=2 deg Delta=2 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_3(k=2;rho,u) CERTIFIED deg_u=2 deg Delta=2 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_3(k=3;rho,u) CERTIFIED deg_u=2 deg Delta=2 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_3(k=4;rho,u) CERTIFIED deg_u=2 deg Delta=2 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_3(k=5;rho,u) CERTIFIED deg_u=2 deg Delta=2 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_3(k=7;rho,u) CERTIFIED deg_u=2 deg Delta=2 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_3(k=10;rho,u) CERTIFIED deg_u=2 deg Delta=2 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_3(k=9;rho,u) CERTIFIED deg_u=2 deg Delta=2 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+H_3(r,t0=1/7,w) CERTIFIED deg_u=2 deg Delta=2 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+H_3(r,t0=1,w) CERTIFIED deg_u=2 deg Delta=2 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+H_3(r,t0=5,w) CERTIFIED deg_u=2 deg Delta=2 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+   H_3(r,t,w0=1/3) in (r,t): line fails 0/150
+   H_3(r,t,w0=1) in (r,t): line fails 0/150
+   H_3(r,t,w0=4) in (r,t): line fails 6/150
+   H_3(r0=1/3,t,w) in (t,w): line fails 14/150
+   H_3(r0=1,t,w) in (t,w): line fails 9/150
+   H_3(r0=4,t,w) in (t,w): line fails 7/150
+Phi_4(k=1;rho,u) CERTIFIED deg_u=3 deg Delta=4 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_4(k=2;rho,u) CERTIFIED deg_u=3 deg Delta=6 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_4(k=3;rho,u) CERTIFIED deg_u=3 deg Delta=6 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_4(k=4;rho,u) CERTIFIED deg_u=3 deg Delta=6 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_4(k=5;rho,u) CERTIFIED deg_u=3 deg Delta=6 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_4(k=7;rho,u) CERTIFIED deg_u=3 deg Delta=6 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_4(k=10;rho,u) CERTIFIED deg_u=3 deg Delta=6 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_4(k=11;rho,u) CERTIFIED deg_u=3 deg Delta=6 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+H_4(r,t0=1/7,w) CERTIFIED deg_u=3 deg Delta=6 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+H_4(r,t0=1,w) CERTIFIED deg_u=3 deg Delta=6 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+H_4(r,t0=5,w) CERTIFIED deg_u=3 deg Delta=6 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+   H_4(r,t,w0=1/3) in (r,t): line fails 0/150
+   H_4(r,t,w0=1) in (r,t): line fails 0/150
+   H_4(r,t,w0=4) in (r,t): line fails 5/150
+   H_4(r0=1/3,t,w) in (t,w): line fails 34/150
+   H_4(r0=1,t,w) in (t,w): line fails 34/150
+   H_4(r0=4,t,w) in (t,w): line fails 26/150
+Phi_5(k=1;rho,u) CERTIFIED deg_u=4 deg Delta=6 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_5(k=2;rho,u) CERTIFIED deg_u=4 deg Delta=10 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_5(k=3;rho,u) CERTIFIED deg_u=4 deg Delta=12 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_5(k=4;rho,u) CERTIFIED deg_u=4 deg Delta=12 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_5(k=5;rho,u) CERTIFIED deg_u=4 deg Delta=12 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_5(k=7;rho,u) CERTIFIED deg_u=4 deg Delta=12 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_5(k=10;rho,u) CERTIFIED deg_u=4 deg Delta=12 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_5(k=13;rho,u) CERTIFIED deg_u=4 deg Delta=12 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+H_5(r,t0=1/7,w) CERTIFIED deg_u=4 deg Delta=12 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+H_5(r,t0=1,w) CERTIFIED deg_u=4 deg Delta=12 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+H_5(r,t0=5,w) CERTIFIED deg_u=4 deg Delta=12 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+   H_5(r,t,w0=1/3) in (r,t): line fails 0/150
+   H_5(r,t,w0=1) in (r,t): line fails 0/150
+   H_5(r,t,w0=4) in (r,t): line fails 0/150
+   H_5(r0=1/3,t,w) in (t,w): line fails 34/150
+   H_5(r0=1,t,w) in (t,w): line fails 45/150
+   H_5(r0=4,t,w) in (t,w): line fails 68/150
+Phi_6(k=1;rho,u) CERTIFIED deg_u=5 deg Delta=8 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_6(k=2;rho,u) CERTIFIED deg_u=5 deg Delta=14 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_6(k=3;rho,u) CERTIFIED deg_u=5 deg Delta=18 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_6(k=4;rho,u) CERTIFIED deg_u=5 deg Delta=20 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+Phi_6(k=5;rho,u) CERTIFIED deg_u=5 deg Delta=20 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.1s)
+Phi_6(k=7;rho,u) CERTIFIED deg_u=5 deg Delta=20 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.1s)
+Phi_6(k=10;rho,u) CERTIFIED deg_u=5 deg Delta=20 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.1s)
+Phi_6(k=15;rho,u) CERTIFIED deg_u=5 deg Delta=20 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.1s)
+H_6(r,t0=1/7,w) CERTIFIED deg_u=5 deg Delta=20 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.1s)
+H_6(r,t0=1,w) CERTIFIED deg_u=5 deg Delta=20 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.0s)
+H_6(r,t0=5,w) CERTIFIED deg_u=5 deg Delta=20 #real roots of Delta=0 samples=1 (interp 0.0s, total 0.1s)
+   H_6(r,t,w0=1/3) in (r,t): line fails 0/150
+   H_6(r,t,w0=1) in (r,t): line fails 0/150
+   H_6(r,t,w0=4) in (r,t): line fails 0/150
+   H_6(r0=1/3,t,w) in (t,w): line fails 50/150
+   H_6(r0=1,t,w) in (t,w): line fails 57/150
+   H_6(r0=4,t,w) in (t,w): line fails 100/150
+ALL CERTIFIED: True
+== per-level u_c + global rho: fails/400
+  n=2 k=2: 0
+  n=3 k=2: 0
+  n=4 k=2: 0
+  n=5 k=2: 0
+  n=6 k=2: 0
+  n=2 k=3: 0
+  n=3 k=3: 0
+  n=4 k=3: 0
+  n=5 k=3: 0
+  n=3 k=4: 1
+  n=4 k=4: 0
+  n=3 k=5: 0

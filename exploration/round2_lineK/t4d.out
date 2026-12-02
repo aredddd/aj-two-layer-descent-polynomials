@@ -1,0 +1,111 @@
+n=2  F_{n+1}+lam*(1-r)F_n : unstable for 7/12 lam>0, 1/12 lam<0
+n=2  F_{n+1}+lam*(t(1-r))F_n : unstable for 0/12 lam>0, 2/12 lam<0
+n=2  F_{n+1}+lam*(1)F_n : unstable for 2/12 lam>0, 0/12 lam<0
+n=2  F_{n+1}+lam*(t)F_n : unstable for 0/12 lam>0, 0/12 lam<0
+n=2  F_{n+1}+lam*(r)F_n : unstable for 0/12 lam>0, 9/12 lam<0
+n=2  F_{n+1}+lam*((t-1)(1-r))F_n : unstable for 0/12 lam>0, 9/12 lam<0
+n=2  F_{n+1}+lam*(r(1-r))F_n : unstable for 12/12 lam>0, 12/12 lam<0
+n=2  F_{n+1}+lam*(t-r)F_n : unstable for 7/12 lam>0, 0/12 lam<0
+n=2  F_{n+1}+lam*((1-r)^2)F_n : unstable for 12/12 lam>0, 12/12 lam<0
+n=3  F_{n+1}+lam*(1-r)F_n : unstable for 10/12 lam>0, 0/12 lam<0
+n=3  F_{n+1}+lam*(t(1-r))F_n : unstable for 0/12 lam>0, 1/12 lam<0
+n=3  F_{n+1}+lam*(1)F_n : unstable for 0/12 lam>0, 0/12 lam<0
+n=3  F_{n+1}+lam*(t)F_n : unstable for 0/12 lam>0, 0/12 lam<0
+n=3  F_{n+1}+lam*(r)F_n : unstable for 0/12 lam>0, 6/12 lam<0
+n=3  F_{n+1}+lam*((t-1)(1-r))F_n : unstable for 0/12 lam>0, 10/12 lam<0
+n=3  F_{n+1}+lam*(r(1-r))F_n : unstable for 12/12 lam>0, 12/12 lam<0
+n=3  F_{n+1}+lam*(t-r)F_n : unstable for 9/12 lam>0, 0/12 lam<0
+n=3  F_{n+1}+lam*((1-r)^2)F_n : unstable for 12/12 lam>0, 12/12 lam<0
+n=4  F_{n+1}+lam*(1-r)F_n : unstable for 6/12 lam>0, 0/12 lam<0
+n=4  F_{n+1}+lam*(t(1-r))F_n : unstable for 0/12 lam>0, 1/12 lam<0
+n=4  F_{n+1}+lam*(1)F_n : unstable for 0/12 lam>0, 0/12 lam<0
+n=4  F_{n+1}+lam*(t)F_n : unstable for 0/12 lam>0, 0/12 lam<0
+n=4  F_{n+1}+lam*(r)F_n : unstable for 0/12 lam>0, 9/12 lam<0
+n=4  F_{n+1}+lam*((t-1)(1-r))F_n : unstable for 0/12 lam>0, 5/12 lam<0
+n=4  F_{n+1}+lam*(r(1-r))F_n : unstable for 12/12 lam>0, 12/12 lam<0
+n=4  F_{n+1}+lam*(t-r)F_n : unstable for 7/12 lam>0, 0/12 lam<0
+n=4  F_{n+1}+lam*((1-r)^2)F_n : unstable for 12/12 lam>0, 12/12 lam<0
+n=5  F_{n+1}+lam*(1-r)F_n : unstable for 11/12 lam>0, 0/12 lam<0
+n=5  F_{n+1}+lam*(t(1-r))F_n : unstable for 0/12 lam>0, 1/12 lam<0
+n=5  F_{n+1}+lam*(1)F_n : unstable for 0/12 lam>0, 0/12 lam<0
+n=5  F_{n+1}+lam*(t)F_n : unstable for 0/12 lam>0, 0/12 lam<0
+n=5  F_{n+1}+lam*(r)F_n : unstable for 0/12 lam>0, 5/12 lam<0
+n=5  F_{n+1}+lam*((t-1)(1-r))F_n : unstable for 0/12 lam>0, 4/12 lam<0
+n=5  F_{n+1}+lam*(r(1-r))F_n : unstable for 12/12 lam>0, 12/12 lam<0
+n=5  F_{n+1}+lam*(t-r)F_n : unstable for 5/12 lam>0, 0/12 lam<0
+n=5  F_{n+1}+lam*((1-r)^2)F_n : unstable for 12/12 lam>0, 12/12 lam<0
+n=6  F_{n+1}+lam*(1-r)F_n : unstable for 5/12 lam>0, 0/12 lam<0
+n=6  F_{n+1}+lam*(t(1-r))F_n : unstable for 0/12 lam>0, 0/12 lam<0
+n=6  F_{n+1}+lam*(1)F_n : unstable for 0/12 lam>0, 0/12 lam<0
+n=6  F_{n+1}+lam*(t)F_n : unstable for 0/12 lam>0, 1/12 lam<0
+n=6  F_{n+1}+lam*(r)F_n : unstable for 0/12 lam>0, 5/12 lam<0
+n=6  F_{n+1}+lam*((t-1)(1-r))F_n : unstable for 0/12 lam>0, 6/12 lam<0
+n=6  F_{n+1}+lam*(r(1-r))F_n : unstable for 12/12 lam>0, 12/12 lam<0
+n=6  F_{n+1}+lam*(t-r)F_n : unstable for 7/12 lam>0, 1/12 lam<0
+n=6  F_{n+1}+lam*((1-r)^2)F_n : unstable for 12/12 lam>0, 12/12 lam<0
+n=2  F_{n+1} + lam*(t)F_n, lam>0: unstable for 0/12 lam 
+n=2  F_{n+1} + lam*(r)F_n, lam>0: unstable for 0/12 lam 
+n=2  F_{n+1} + lam*(t(1-r))F_n, lam>0: unstable for 0/12 lam 
+n=2  F_{n+1} + lam*((t-1)(1-r))F_n, lam>0: unstable for 0/12 lam 
+n=2  F_{n+1} - lam*(1)F_n, lam>0: unstable for 0/12 lam 
+n=2  F_{n+1} - lam*(1-r)F_n, lam>0: unstable for 0/12 lam 
+n=2  F_{n+1} - lam*(t-r)F_n, lam>0: unstable for 4/12 lam first: lam=-7 line A=['-27/4', '-10/3'] B=['5', '1/4910']
+n=2  F_{n+1} + lam*(rt)F_n, lam>0: unstable for 1/12 lam first: lam=40 line A=['-2', '-3/2'] B=['1/2832', '1/3517']
+n=2  F_{n+1} + lam*(r+t)F_n, lam>0: unstable for 0/12 lam 
+n=2  F_{n+1} - lam*(1-t)F_n, lam>0: unstable for 0/12 lam 
+n=2  F_{n+1} + lam*((1-r)(1-t)... sign+)F_n, lam>0: unstable for 7/12 lam first: lam=1 line A=['-19/8', '-17/4'] B=['1/4340', '1622']
+n=3  F_{n+1} + lam*(t)F_n, lam>0: unstable for 0/12 lam 
+n=3  F_{n+1} + lam*(r)F_n, lam>0: unstable for 0/12 lam 
+n=3  F_{n+1} + lam*(t(1-r))F_n, lam>0: unstable for 0/12 lam 
+n=3  F_{n+1} + lam*((t-1)(1-r))F_n, lam>0: unstable for 0/12 lam 
+n=3  F_{n+1} - lam*(1)F_n, lam>0: unstable for 0/12 lam 
+n=3  F_{n+1} - lam*(1-r)F_n, lam>0: unstable for 0/12 lam 
+n=3  F_{n+1} - lam*(t-r)F_n, lam>0: unstable for 3/12 lam first: lam=-40 line A=['13/4', '-35/4'] B=['4', '1/178']
+n=3  F_{n+1} + lam*(rt)F_n, lam>0: unstable for 4/12 lam first: lam=40 line A=['-3', '-2'] B=['7/4', '7/3']
+n=3  F_{n+1} + lam*(r+t)F_n, lam>0: unstable for 0/12 lam 
+n=3  F_{n+1} - lam*(1-t)F_n, lam>0: unstable for 0/12 lam 
+n=3  F_{n+1} + lam*((1-r)(1-t)... sign+)F_n, lam>0: unstable for 6/12 lam first: lam=1 line A=['-22/3', '14'] B=['1/913', '2473']
+n=4  F_{n+1} + lam*(t)F_n, lam>0: unstable for 0/12 lam 
+n=4  F_{n+1} + lam*(r)F_n, lam>0: unstable for 0/12 lam 
+n=4  F_{n+1} + lam*(t(1-r))F_n, lam>0: unstable for 0/12 lam 
+n=4  F_{n+1} + lam*((t-1)(1-r))F_n, lam>0: unstable for 0/12 lam 
+n=4  F_{n+1} - lam*(1)F_n, lam>0: unstable for 0/12 lam 
+n=4  F_{n+1} - lam*(1-r)F_n, lam>0: unstable for 0/12 lam 
+n=4  F_{n+1} - lam*(t-r)F_n, lam>0: unstable for 3/12 lam first: lam=-40 line A=['12/7', '-11/4'] B=['5', '4']
+n=4  F_{n+1} + lam*(rt)F_n, lam>0: unstable for 2/12 lam first: lam=40 line A=['-3/2', '3'] B=['5/2', '4199']
+n=4  F_{n+1} + lam*(r+t)F_n, lam>0: unstable for 0/12 lam 
+n=4  F_{n+1} - lam*(1-t)F_n, lam>0: unstable for 0/12 lam 
+n=4  F_{n+1} + lam*((1-r)(1-t)... sign+)F_n, lam>0: unstable for 6/12 lam first: lam=1 line A=['-13/4', '0'] B=['1596', '1/1408']
+n=5  F_{n+1} + lam*(t)F_n, lam>0: unstable for 0/12 lam 
+n=5  F_{n+1} + lam*(r)F_n, lam>0: unstable for 0/12 lam 
+n=5  F_{n+1} + lam*(t(1-r))F_n, lam>0: unstable for 0/12 lam 
+n=5  F_{n+1} + lam*((t-1)(1-r))F_n, lam>0: unstable for 0/12 lam 
+n=5  F_{n+1} - lam*(1)F_n, lam>0: unstable for 0/12 lam 
+n=5  F_{n+1} - lam*(1-r)F_n, lam>0: unstable for 0/12 lam 
+n=5  F_{n+1} - lam*(t-r)F_n, lam>0: unstable for 3/12 lam first: lam=-40 line A=['10', '-34/3'] B=['7', '3/2']
+n=5  F_{n+1} + lam*(rt)F_n, lam>0: unstable for 3/12 lam first: lam=40 line A=['-3/2', '39/2'] B=['1/2889', '4']
+n=5  F_{n+1} + lam*(r+t)F_n, lam>0: unstable for 0/12 lam 
+n=5  F_{n+1} - lam*(1-t)F_n, lam>0: unstable for 0/12 lam 
+n=5  F_{n+1} + lam*((1-r)(1-t)... sign+)F_n, lam>0: unstable for 6/12 lam first: lam=1 line A=['-38', '17/4'] B=['4/3', '4518']
+n=6  F_{n+1} + lam*(t)F_n, lam>0: unstable for 0/12 lam 
+n=6  F_{n+1} + lam*(r)F_n, lam>0: unstable for 0/12 lam 
+n=6  F_{n+1} + lam*(t(1-r))F_n, lam>0: unstable for 0/12 lam 
+n=6  F_{n+1} + lam*((t-1)(1-r))F_n, lam>0: unstable for 0/12 lam 
+n=6  F_{n+1} - lam*(1)F_n, lam>0: unstable for 0/12 lam 
+n=6  F_{n+1} - lam*(1-r)F_n, lam>0: unstable for 0/12 lam 
+n=6  F_{n+1} - lam*(t-r)F_n, lam>0: unstable for 3/12 lam first: lam=-40 line A=['1/3', '-3/2'] B=['1', '1/4926']
+n=6  F_{n+1} + lam*(rt)F_n, lam>0: unstable for 3/12 lam first: lam=40 line A=['-4', '8'] B=['1/2', '7/3']
+n=6  F_{n+1} + lam*(r+t)F_n, lam>0: unstable for 0/12 lam 
+n=6  F_{n+1} - lam*(1-t)F_n, lam>0: unstable for 0/12 lam 
+n=6  F_{n+1} + lam*((1-r)(1-t)... sign+)F_n, lam>0: unstable for 5/12 lam first: lam=2 line A=['-8', '23/6'] B=['7/4', '3273']
+n=7  F_{n+1} + lam*(t)F_n, lam>0: unstable for 0/12 lam 
+n=7  F_{n+1} + lam*(r)F_n, lam>0: unstable for 0/12 lam 
+n=7  F_{n+1} + lam*(t(1-r))F_n, lam>0: unstable for 0/12 lam 
+n=7  F_{n+1} + lam*((t-1)(1-r))F_n, lam>0: unstable for 0/12 lam 
+n=7  F_{n+1} - lam*(1)F_n, lam>0: unstable for 0/12 lam 
+n=7  F_{n+1} - lam*(1-r)F_n, lam>0: unstable for 0/12 lam 
+n=7  F_{n+1} - lam*(t-r)F_n, lam>0: unstable for 3/12 lam first: lam=-40 line A=['24', '-5'] B=['3532', '1/2921']
+n=7  F_{n+1} + lam*(rt)F_n, lam>0: unstable for 4/12 lam first: lam=40 line A=['-4', '12/5'] B=['9/4', '1']
+n=7  F_{n+1} + lam*(r+t)F_n, lam>0: unstable for 0/12 lam 
+n=7  F_{n+1} - lam*(1-t)F_n, lam>0: unstable for 0/12 lam 
+n=7  F_{n+1} + lam*((1-r)(1-t)... sign+)F_n, lam>0: unstable for 3/12 lam first: lam=7 line A=['-38/3', '11/2'] B=['4', '876']

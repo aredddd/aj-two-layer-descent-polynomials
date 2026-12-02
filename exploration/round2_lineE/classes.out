@@ -1,0 +1,41 @@
+n=2 k=0 j=1 |W|=2  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=2 k=1 j=1 |W|=3  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=2 k=1 j=2 |W|=2  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok
+n=2 k=2 j=1 |W|=5  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok
+n=2 k=2 j=2 |W|=3  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=2 k=2 j=3 |W|=2  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=3 k=0 j=1 |W|=6  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=3 k=0 j=2 |W|=2  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=3 k=1 j=1 |W|=12  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=3 k=1 j=2 |W|=6  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/s:ok r,t|s/-:ok r,t|s/s:ok
+n=3 k=1 j=3 |W|=2  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok
+n=3 k=2 j=1 |W|=26  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok
+n=3 k=2 j=2 |W|=12  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok
+n=3 k=2 j=3 |W|=6  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r,t|s/-:ok r,t|s/e:ok
+n=3 k=2 j=4 |W|=2  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=3 k=3 j=1 |W|=61  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok
+n=3 k=3 j=2 |W|=26  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok
+n=3 k=3 j=3 |W|=12  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=3 k=3 j=4 |W|=6  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=4 k=0 j=1 |W|=24  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=4 k=0 j=2 |W|=6  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=4 k=0 j=3 |W|=2  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=4 k=1 j=1 |W|=60  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=4 k=1 j=2 |W|=24  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/s:ok r,t|s/-:ok r,t|s/s:ok
+n=4 k=1 j=3 |W|=6  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/s:ok r,t|s/-:ok r,t|s/s:ok
+n=4 k=1 j=4 |W|=2  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok
+n=4 k=2 j=1 |W|=160  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok
+n=4 k=2 j=2 |W|=60  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok
+n=4 k=2 j=3 |W|=24  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok
+n=4 k=2 j=4 |W|=6  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r,t|s/-:ok r,t|s/e:ok
+n=4 k=2 j=5 |W|=2  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=4 k=3 j=1 |W|=455  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok
+n=4 k=3 j=2 |W|=160  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok
+n=4 k=3 j=3 |W|=60  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok
+n=4 k=3 j=4 |W|=24  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r,t|s/-:ok r,t|s/e:ok
+n=4 k=3 j=5 |W|=6  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=4 k=4 j=1 |W|=1379  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok
+n=4 k=4 j=2 |W|=455  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok
+n=4 k=4 j=3 |W|=160  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok
+n=4 k=4 j=4 |W|=60  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok
+n=4 k=4 j=5 |W|=24  r|t,t/-:ok r|t,t/e:ok r|t,t/s:ok r|t,t/se:ok s,s|t/-:ok s,s|t/e:ok s,s|t/s:ok s,s|t/se:ok r|s|t/-:ok r|s|t/e:ok r|s|t/s:ok r|s|t/se:ok r,t|s/-:ok r,t|s/e:ok r,t|s/s:ok r,t|s/se:ok

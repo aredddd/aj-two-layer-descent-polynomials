@@ -1,0 +1,20 @@
+N=2 done 0s
+N=3 done 0s
+N=4 done 0s
+N=5 done 0s
+N=6 done 0s
+N=7 done 0s
+N=8 done 0s
+N=9 done 1s
+N=10 done 1s
+N=11 done 1s
+N=12 done 2s
+N=13 done 2s
+N=14 done 5s
+N=15 done 11s
+N=16 done 28s
+N=17 done 74s
+N=18 done 199s
+shapes tested: 153 NOT real-rooted: []
+shapes whose D has a multiple root: []
+python3 scripts/dcheck.py 18  186.63s user 4.26s system 95% cpu 3:18.94 total

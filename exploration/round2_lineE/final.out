@@ -1,0 +1,84 @@
+diag n=2 |W|=5 F(r,t)                   vars=2 lines=3000: survives
+diag n=2 |W|=5 E1 r_top|t               vars=2 lines=3000: survives
+diag n=2 |W|=5 E1m s|t_bottom           vars=2 lines=3000: survives
+diag n=2 |W|=5 bad s|t_top              vars=2 lines=3000: survives
+diag n=2 |W|=5 A2 {xx,yxD}|{yxU,yy}     vars=2 lines=3000: survives
+diag n=2 |W|=5 E2 {xx,yxD}:R|t          vars=2 lines=3000: survives
+diag n=2 |W|=5 E2m s|{yxD,yy}:L         vars=2 lines=3000: survives
+diag n=2 |W|=5 3var xx|yxD|{yxU,yy}     vars=3 lines=3000: REFUTED
+diag n=2 |W|=5 3var xx|yxU|yxD,yy       vars=3 lines=3000: REFUTED
+diag n=3 |W|=61 F(r,t)                   vars=2 lines=2000: survives
+diag n=3 |W|=61 E1 r_top|t               vars=3 lines=2000: survives
+diag n=3 |W|=61 E1m s|t_bottom           vars=3 lines=2000: survives
+diag n=3 |W|=61 bad s|t_top              vars=3 lines=2000: survives
+diag n=3 |W|=61 A2 {xx,yxD}|{yxU,yy}     vars=2 lines=2000: survives
+diag n=3 |W|=61 E2 {xx,yxD}:R|t          vars=3 lines=2000: survives
+diag n=3 |W|=61 E2m s|{yxD,yy}:L         vars=3 lines=2000: survives
+diag n=3 |W|=61 3var xx|yxD|{yxU,yy}     vars=3 lines=2000: REFUTED
+diag n=3 |W|=61 3var xx|yxU|yxD,yy       vars=3 lines=2000: REFUTED
+diag n=4 |W|=1379 F(r,t)                   vars=2 lines=800: survives
+diag n=4 |W|=1379 E1 r_top|t               vars=4 lines=800: survives
+diag n=4 |W|=1379 E1m s|t_bottom           vars=4 lines=800: survives
+diag n=4 |W|=1379 bad s|t_top              vars=4 lines=800: survives
+diag n=4 |W|=1379 A2 {xx,yxD}|{yxU,yy}     vars=2 lines=800: REFUTED
+diag n=4 |W|=1379 E2 {xx,yxD}:R|t          vars=4 lines=800: survives
+diag n=4 |W|=1379 E2m s|{yxD,yy}:L         vars=4 lines=800: survives
+diag n=4 |W|=1379 3var xx|yxD|{yxU,yy}     vars=3 lines=800: REFUTED
+diag n=4 |W|=1379 3var xx|yxU|yxD,yy       vars=3 lines=800: REFUTED
+diag n=5 |W|=49946 F(r,t)                   vars=2 lines=300: survives
+diag n=5 |W|=49946 E1 r_top|t               vars=5 lines=300: survives
+diag n=5 |W|=49946 E1m s|t_bottom           vars=5 lines=300: survives
+diag n=5 |W|=49946 bad s|t_top              vars=5 lines=300: REFUTED
+diag n=5 |W|=49946 A2 {xx,yxD}|{yxU,yy}     vars=2 lines=300: REFUTED
+diag n=5 |W|=49946 E2 {xx,yxD}:R|t          vars=5 lines=300: survives
+diag n=5 |W|=49946 E2m s|{yxD,yy}:L         vars=5 lines=300: survives
+diag n=5 |W|=49946 3var xx|yxD|{yxU,yy}     vars=3 lines=300: REFUTED
+diag n=5 |W|=49946 3var xx|yxU|yxD,yy       vars=3 lines=300: REFUTED
+time 4.617926359176636
+class n=5 k=0 j=1 |W|=120 refuted: none
+class n=5 k=1 j=1 |W|=360 refuted: none
+class n=5 k=1 j=2 |W|=120 refuted: none
+class n=5 k=2 j=1 |W|=1140 refuted: ['A2 {xx,yxD}|{yxU,yy}/-', 'A2 {xx,yxD}|{yxU,yy}/e', 'E2 {xx,yxD}:R|t/-', 'E2 {xx,yxD}:R|t/e']
+class n=5 k=2 j=2 |W|=360 refuted: none
+class n=5 k=2 j=3 |W|=120 refuted: none
+class n=5 k=3 j=1 |W|=3810 refuted: ['E2 {xx,yxD}:R|t/-', 'E2 {xx,yxD}:R|t/e', 'E2 {xx,yxD}:R|t/s']
+class n=5 k=3 j=2 |W|=1140 refuted: ['E2 {xx,yxD}:R|t/-', 'E2 {xx,yxD}:R|t/e']
+class n=5 k=3 j=3 |W|=360 refuted: none
+class n=5 k=3 j=4 |W|=120 refuted: none
+class n=5 k=4 j=1 |W|=13434 refuted: ['A2 {xx,yxD}|{yxU,yy}/-', 'A2 {xx,yxD}|{yxU,yy}/e', 'A2 {xx,yxD}|{yxU,yy}/s', 'A2 {xx,yxD}|{yxU,yy}/se', 'E2 {xx,yxD}:R|t/-', 'E2 {xx,yxD}:R|t/e']
+class n=5 k=4 j=2 |W|=3810 refuted: ['E2 {xx,yxD}:R|t/e']
+class n=5 k=4 j=3 |W|=1140 refuted: ['E2 {xx,yxD}:R|t/e']
+class n=5 k=4 j=4 |W|=360 refuted: none
+class n=5 k=4 j=5 |W|=120 refuted: none
+class n=5 k=5 j=1 |W|=49946 refuted: ['A2 {xx,yxD}|{yxU,yy}/-', 'A2 {xx,yxD}|{yxU,yy}/e', 'A2 {xx,yxD}|{yxU,yy}/s', 'A2 {xx,yxD}|{yxU,yy}/se']
+class n=5 k=5 j=2 |W|=13434 refuted: ['A2 {xx,yxD}|{yxU,yy}/-', 'A2 {xx,yxD}|{yxU,yy}/e', 'A2 {xx,yxD}|{yxU,yy}/s', 'A2 {xx,yxD}|{yxU,yy}/se']
+class n=5 k=5 j=3 |W|=3810 refuted: none
+class n=5 k=5 j=4 |W|=1140 refuted: ['E1 r_top|t/e', 'E1 r_top|t/se']
+class n=5 k=5 j=5 |W|=360 refuted: none
+class n=5 k=5 j=6 |W|=120 refuted: none
+class n=6 k=0 j=1 |W|=720 refuted: none
+class n=6 k=1 j=1 |W|=2520 refuted: none
+class n=6 k=1 j=2 |W|=720 refuted: none
+class n=6 k=2 j=1 |W|=9240 refuted: ['A2 {xx,yxD}|{yxU,yy}/-', 'A2 {xx,yxD}|{yxU,yy}/e', 'E2 {xx,yxD}:R|t/-', 'E2 {xx,yxD}:R|t/e']
+class n=6 k=2 j=2 |W|=2520 refuted: none
+class n=6 k=2 j=3 |W|=720 refuted: none
+class n=6 k=3 j=1 |W|=35490 refuted: ['A2 {xx,yxD}|{yxU,yy}/s', 'A2 {xx,yxD}|{yxU,yy}/se', 'E2 {xx,yxD}:R|t/-', 'E2 {xx,yxD}:R|t/e', 'E2 {xx,yxD}:R|t/s', 'E2 {xx,yxD}:R|t/se']
+class n=6 k=3 j=2 |W|=9240 refuted: ['E2 {xx,yxD}:R|t/-', 'E2 {xx,yxD}:R|t/e']
+class n=6 k=3 j=3 |W|=2520 refuted: none
+class n=6 k=3 j=4 |W|=720 refuted: none
+class n=6 k=4 j=1 |W|=142758 refuted: ['A2 {xx,yxD}|{yxU,yy}/-', 'A2 {xx,yxD}|{yxU,yy}/e', 'A2 {xx,yxD}|{yxU,yy}/s', 'A2 {xx,yxD}|{yxU,yy}/se', 'E2 {xx,yxD}:R|t/-', 'E2 {xx,yxD}:R|t/e', 'E2 {xx,yxD}:R|t/s', 'E2 {xx,yxD}:R|t/se']
+class n=6 k=4 j=2 |W|=35490 refuted: ['E2 {xx,yxD}:R|t/-', 'E2 {xx,yxD}:R|t/e']
+class n=6 k=4 j=3 |W|=9240 refuted: ['E2 {xx,yxD}:R|t/-', 'E2 {xx,yxD}:R|t/e']
+class n=6 k=4 j=4 |W|=2520 refuted: none
+class n=6 k=4 j=5 |W|=720 refuted: none
+class n=6 k=5 j=2 |W|=142758 refuted: none
+class n=6 k=5 j=3 |W|=35490 refuted: ['E2 {xx,yxD}:R|t/e']
+class n=6 k=5 j=4 |W|=9240 refuted: none
+class n=6 k=5 j=5 |W|=2520 refuted: none
+class n=6 k=5 j=6 |W|=720 refuted: none
+class n=6 k=6 j=3 |W|=142758 refuted: ['E1 r_top|t/e', 'E1 r_top|t/se', 'A2 {xx,yxD}|{yxU,yy}/-', 'A2 {xx,yxD}|{yxU,yy}/e', 'A2 {xx,yxD}|{yxU,yy}/s', 'A2 {xx,yxD}|{yxU,yy}/se']
+class n=6 k=6 j=4 |W|=35490 refuted: none
+class n=6 k=6 j=5 |W|=9240 refuted: none
+class n=6 k=6 j=6 |W|=2520 refuted: none
+class n=6 k=6 j=7 |W|=720 refuted: none
+time 62.58068323135376

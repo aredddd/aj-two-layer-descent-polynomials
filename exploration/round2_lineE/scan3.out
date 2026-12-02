@@ -1,0 +1,13 @@
+12 survivors (n<=4)
+xx:S,yxU:S,yxD:S | yy:S
+xx:S,yxU:S,yxD:S | yy:R
+xx:S,yxU:S,yxD:S | yy:RI
+xx:S,yxD:S | yxU:S,yy:S
+xx:R,yxD:R | yxU:S,yy:S
+xx:RI,yxD:RI | yxU:S,yy:S
+xx:S,yxU:S | yxD:L,yy:L
+xx:S,yxU:S | yxD:LI,yy:LI
+xx:S | yxU:S,yxD:S,yy:S
+xx:L | yxU:S,yxD:S,yy:S
+xx:LI | yxU:S,yxD:S,yy:S
+xx:S,yxU:S,yxD:S,yy:S

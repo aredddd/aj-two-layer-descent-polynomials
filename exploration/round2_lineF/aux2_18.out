@@ -1,0 +1,48 @@
+2 1.1205673217773438e-05
+3 8.511543273925781e-05
+4 0.00013899803161621094
+5 0.0002892017364501953
+6 0.0007741451263427734
+7 0.0023233890533447266
+8 0.00740504264831543
+9 0.021184206008911133
+10 0.05936717987060547
+11 0.16382813453674316
+12 0.44222116470336914
+13 1.1716620922088623
+14 2.994659185409546
+15 7.582606077194214
+16 18.73614525794983
+17 46.60856032371521
+18 115.10891604423523
+NMAX 18
+y-step D_{m,n} << D_{m,n+1} << t D_{m,n}: ok 118 fail 18
+    ((3, 2), False, False, True)
+    ((7, 2), False, False, True)
+    ((8, 2), False, False, True)
+    ((9, 2), False, False, True)
+    ((9, 3), False, False, True)
+    ((10, 2), False, False, True)
+    ((10, 3), False, False, True)
+    ((11, 2), False, False, True)
+    ((11, 3), False, False, True)
+    ((12, 2), False, False, True)
+    ((12, 3), False, False, True)
+    ((12, 4), False, False, True)
+    ((13, 2), False, False, True)
+    ((13, 3), False, False, True)
+    ((13, 4), False, False, True)
+    ((14, 2), False, False, True)
+    ((14, 3), False, False, True)
+    ((15, 2), False, False, True)
+x-step D_{m,n} << D_{m+1,n} << t D_{m,n}: ok 136 fail 0
+n=1 Dnn<<Dn,n+1 True Dn,n+1<<Dn+1,n+1 True Dnn<<Dn+1,n True Dn+1,n<<Dn+1,n+1 True Dn,n+1<<Dn+1,n True t^2Dnn<<Dn+1,n+1 False tDnn<<Dn+1,n+1 True Dn+1,n+1<<t^2 Dnn True rr(Dn,n+1 + Dn+1,n) True
+n=2 Dnn<<Dn,n+1 True Dn,n+1<<Dn+1,n+1 True Dnn<<Dn+1,n True Dn+1,n<<Dn+1,n+1 False Dn,n+1<<Dn+1,n True t^2Dnn<<Dn+1,n+1 False tDnn<<Dn+1,n+1 False Dn+1,n+1<<t^2 Dnn False rr(Dn,n+1 + Dn+1,n) True
+n=3 Dnn<<Dn,n+1 True Dn,n+1<<Dn+1,n+1 True Dnn<<Dn+1,n True Dn+1,n<<Dn+1,n+1 True Dn,n+1<<Dn+1,n True t^2Dnn<<Dn+1,n+1 False tDnn<<Dn+1,n+1 False Dn+1,n+1<<t^2 Dnn False rr(Dn,n+1 + Dn+1,n) True
+n=4 Dnn<<Dn,n+1 True Dn,n+1<<Dn+1,n+1 True Dnn<<Dn+1,n True Dn+1,n<<Dn+1,n+1 True Dn,n+1<<Dn+1,n True t^2Dnn<<Dn+1,n+1 False tDnn<<Dn+1,n+1 False Dn+1,n+1<<t^2 Dnn False rr(Dn,n+1 + Dn+1,n) True
+n=5 Dnn<<Dn,n+1 True Dn,n+1<<Dn+1,n+1 True Dnn<<Dn+1,n True Dn+1,n<<Dn+1,n+1 True Dn,n+1<<Dn+1,n True t^2Dnn<<Dn+1,n+1 False tDnn<<Dn+1,n+1 False Dn+1,n+1<<t^2 Dnn False rr(Dn,n+1 + Dn+1,n) True
+n=6 Dnn<<Dn,n+1 True Dn,n+1<<Dn+1,n+1 True Dnn<<Dn+1,n True Dn+1,n<<Dn+1,n+1 True Dn,n+1<<Dn+1,n True t^2Dnn<<Dn+1,n+1 False tDnn<<Dn+1,n+1 False Dn+1,n+1<<t^2 Dnn False rr(Dn,n+1 + Dn+1,n) True
+n=7 Dnn<<Dn,n+1 True Dn,n+1<<Dn+1,n+1 True Dnn<<Dn+1,n True Dn+1,n<<Dn+1,n+1 True Dn,n+1<<Dn+1,n True t^2Dnn<<Dn+1,n+1 False tDnn<<Dn+1,n+1 False Dn+1,n+1<<t^2 Dnn False rr(Dn,n+1 + Dn+1,n) True
+n=8 Dnn<<Dn,n+1 True Dn,n+1<<Dn+1,n+1 True Dnn<<Dn+1,n True Dn+1,n<<Dn+1,n+1 True Dn,n+1<<Dn+1,n True t^2Dnn<<Dn+1,n+1 False tDnn<<Dn+1,n+1 False Dn+1,n+1<<t^2 Dnn False rr(Dn,n+1 + Dn+1,n) True
+
+[exited with code 0]

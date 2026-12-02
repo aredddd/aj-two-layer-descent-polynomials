@@ -1,0 +1,35 @@
+F_{1,1} monomial/trivial
+F_{1,2}(s,t) STABLE (certified) deg=1 discdeg=0 sqfree deg=0 real roots of disc=0 samples=1 time=0.0s
+F_{1,3}(s,t) STABLE (certified) deg=2 discdeg=2 sqfree deg=2 real roots of disc=0 samples=1 time=0.0s
+F_{1,4}(s,t) STABLE (certified) deg=3 discdeg=4 sqfree deg=4 real roots of disc=0 samples=1 time=0.0s
+F_{1,5}(s,t) STABLE (certified) deg=4 discdeg=6 sqfree deg=6 real roots of disc=0 samples=1 time=0.0s
+F_{1,6}(s,t) STABLE (certified) deg=5 discdeg=8 sqfree deg=8 real roots of disc=0 samples=1 time=0.0s
+F_{2,1} monomial/trivial
+F_{2,2}(s,t) STABLE (certified) deg=2 discdeg=2 sqfree deg=2 real roots of disc=0 samples=1 time=0.0s
+F_{2,3}(s,t) STABLE (certified) deg=3 discdeg=6 sqfree deg=6 real roots of disc=0 samples=1 time=0.0s
+F_{2,4}(s,t) STABLE (certified) deg=4 discdeg=10 sqfree deg=10 real roots of disc=0 samples=1 time=0.0s
+F_{2,5}(s,t) STABLE (certified) deg=5 discdeg=14 sqfree deg=14 real roots of disc=0 samples=1 time=0.0s
+F_{2,6}(s,t) STABLE (certified) deg=6 discdeg=18 sqfree deg=18 real roots of disc=0 samples=1 time=0.1s
+F_{3,1}(s,t) STABLE (certified) deg=1 discdeg=0 sqfree deg=0 real roots of disc=0 samples=1 time=0.0s
+F_{3,2}(s,t) STABLE (certified) deg=2 discdeg=2 sqfree deg=2 real roots of disc=0 samples=1 time=0.0s
+F_{3,3}(s,t) STABLE (certified) deg=4 discdeg=8 sqfree deg=8 real roots of disc=0 samples=1 time=0.0s
+F_{3,4}(s,t) STABLE (certified) deg=5 discdeg=16 sqfree deg=16 real roots of disc=0 samples=1 time=0.0s
+F_{3,5}(s,t) STABLE (certified) deg=6 discdeg=22 sqfree deg=22 real roots of disc=0 samples=1 time=0.5s
+F_{3,6}(s,t) STABLE (certified) deg=7 discdeg=28 sqfree deg=28 real roots of disc=0 samples=1 time=4.4s
+F_{4,1}(s,t) STABLE (certified) deg=2 discdeg=0 sqfree deg=0 real roots of disc=0 samples=1 time=0.0s
+F_{4,2}(s,t) STABLE (certified) deg=3 discdeg=4 sqfree deg=4 real roots of disc=0 samples=1 time=0.0s
+F_{4,3}(s,t) STABLE (certified) deg=4 discdeg=8 sqfree deg=8 real roots of disc=0 samples=1 time=0.0s
+F_{4,4}(s,t) STABLE (certified) deg=6 discdeg=18 sqfree deg=18 real roots of disc=0 samples=1 time=0.1s
+F_{4,5}(s,t) STABLE (certified) deg=7 discdeg=30 sqfree deg=30 real roots of disc=0 samples=1 time=4.1s
+F_{4,6}(s,t) STABLE (certified) deg=8 discdeg=38 sqfree deg=38 real roots of disc=0 samples=1 time=38.8s
+F_{5,1}(s,t) STABLE (certified) deg=3 discdeg=0 sqfree deg=0 real roots of disc=0 samples=1 time=0.0s
+F_{5,2}(s,t) STABLE (certified) deg=4 discdeg=6 sqfree deg=6 real roots of disc=0 samples=1 time=0.0s
+F_{5,3}(s,t) STABLE (certified) deg=5 discdeg=12 sqfree deg=12 real roots of disc=0 samples=1 time=0.0s
+F_{5,4}(s,t) STABLE (certified) deg=6 discdeg=18 sqfree deg=18 real roots of disc=0 samples=1 time=0.2s
+F_{5,5}(s,t) STABLE (certified) deg=8 discdeg=32 sqfree deg=32 real roots of disc=0 samples=1 time=13.4s
+F_{5,6}(s,t) STABLE (certified) deg=9 discdeg=48 sqfree deg=48 real roots of disc=0 samples=1 time=227.3s
+F_{6,1}(s,t) STABLE (certified) deg=4 discdeg=0 sqfree deg=0 real roots of disc=0 samples=1 time=0.0s
+F_{6,2}(s,t) STABLE (certified) deg=5 discdeg=8 sqfree deg=8 real roots of disc=0 samples=1 time=0.0s
+F_{6,3}(s,t) STABLE (certified) deg=6 discdeg=16 sqfree deg=16 real roots of disc=0 samples=1 time=0.1s
+F_{6,4}(s,t) STABLE (certified) deg=7 discdeg=24 sqfree deg=24 real roots of disc=0 samples=1 time=1.8s
+F_{6,5}(s,t) STABLE (certified) deg=8 discdeg=32 sqfree deg=32 real roots of disc=0 samples=1 time=18.2s
